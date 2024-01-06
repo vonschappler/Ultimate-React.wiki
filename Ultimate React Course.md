@@ -10,7 +10,7 @@ The repository folder structure was made a bit different than suggested in the c
 
 # Course Sections/Modules
 
-The Sections listed here are organized not alphabetically, but in the order in which they were presented in the course and only sections from which personal notes were taken are listed here.
+The sections listed here are organized not alphabetically, but in the order in which they were presented in the course and only sections from which personal notes were taken are listed here.
 
 It's important to note that some sections of the course were simply introductory videos or may not have have presented new content considered by me relevant to take additional notes.
 
@@ -18,15 +18,101 @@ It's important to note that some sections of the course were simply introductory
 
 1. [A First Look at React](./A-First-Look-at-React):
 
-This module focus on the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app.
+This section focus on the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app.
 
 2. [Review of Essential JavaScript for React](./Review-of-Essential-JavaScript-for-React)
 
-This module focus in making a general overview of some basic JavaScript concepts which are used consistently while writing **React** code.
+This section focus in making a general overview of some basic JavaScript concepts which are used consistently while writing **React** code.
 
 3. [Working with Components, Props and JSX](./Working-with-Components-Props-and-JSX)
 
-This module focus in presenting the . 
+This section is focused on presenting the concepts of Components, Props and JSX used by React.
+
+4. [State, Events and Forms: interactive components](./State-Events-and-Forms-interactive-components)
+ 
+This section is focused on the creation of interactive components in react, by using states, events and forms.
+
+5. [Thinking in React: State Management](./Thinking-in-React-State-management)
+
+
+
+6. [Thinking in React: Components, Composition and Reusability](./Thinking-in-React-Components-Composition-and-Reusability)
+
+
+
+7. [How React works behind the scenes](./How-React-works-behind-the-Scenes)
+
+
+
+8. [Effects and Data Fetching](./Effects-and-Data-Fetching)
+
+
+
+9. [Custom Hooks, Refs and more State](./Custom-hooks-Refs-and-more-State)
+
+
+
+10. [React before hooks: class-based React](./React-before-hooks-class-based-React)
+
+
+
+11. [The advanced useReducer hook](./The-advanced-useReducer-hook)
+
+
+
+12. [React Router: Building Single-Page Applications (SPA)](./React-Router-Building-Single-page-Applications-SPA)
+
+
+
+13. [Advanced State Management: The Context API](./Advanced-State-management-the-context-API)
+
+
+
+
+14. [Performance Optimization and Advanced useEffect](./Performance-optimization-and-advanced-useEffect)
+
+
+
+15. [Redux and Modern Redux Toolkit (with Thunks)](./Redux-and-Modern-Redux-Toolkit-with-Thunks)
+
+
+
+16. [React Router with data loading (v6.4+)](./React-Router-with-data-loading)
+
+
+
+17. [Tailwind CSS Crash Course: Styling the App](./Tailwind-CSS-Cracsh-Course-styling-the-app)
+
+
+
+18. [Adding Redux and Advanced React Router](./Adding-Redux-and-advanced-React-Router)
+
+
+
+19. [Setting up the biggest project + styled components](./Setting-up-the-biggest-project)
+
+
+20. [Supabase Crash Course: Building a Back-End](./Supabase-Crash-Course-building-a-Back-end)
+
+
+
+21. [React Query: managing remote state](./React-Query-managing-remote-state)
+
+
+
+22. [Advanced React patterns](./Advanced-React-patterns)
+
+
+
+
+23. [Implementing more features: Authentication, Dashboard, etc](./Implemeting-more-features-Authentication-Dashboard-etc)
+
+
+
+24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel)
+
+
+
 
 <hr>
 
@@ -91,26 +177,26 @@ The final code presented in the list below also may have differ a bit from the f
 ## Projects Listing
 
 1. **Pizza Menu**: a simple pizza menu
-   1. [Code](https://github.com/vonschappler/react-pizza-menu)
-   1. [Preview](https://vonschappler.github.io/react-pizza-menu/)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-pizza-menu)
+   1. [Deployment Preview](https://vonschappler.github.io/react-pizza-menu/)
 1. **Far Away**: a simple travel planner
-   1. [Code](https://github.com/vonschappler/react-far-away)
-   1. [Preview](https://vonschappler.github.io/react-far-away/)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-far-away)
+   1. [Deployment Preview](https://vonschappler.github.io/react-far-away/)
 1. **eat'n split**: a simple split bill calculator
-   1. [Code](https://github.com/vonschappler/react-eat-n-split)
-   1. [Preview](https://vonschappler.github.io/react-eat-n-split/)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-eat-n-split)
+   1. [Deployment Preview](https://vonschappler.github.io/react-eat-n-split/)
 1. **usePopcorn**: a simple movie catalog with personal ratings
-   1. [Code](https://github.com/vonschappler/react-use-popcorn/)
-   1. [Preview](https://vonschappler.github.io/react-use-popcorn/)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-use-popcorn/)
+   1. [Deployment Preview](https://vonschappler.github.io/react-use-popcorn/)
 1. **Classy Weather**: a simple weather application to display the weely weather in a given location
-   1. [Code](https://github.com/vonschappler/react-classy-weather)
-   1. [Preview](https://vonschappler.github.io/react-classy-weather)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-classy-weather)
+   1. [Deployment Preview](https://vonschappler.github.io/react-classy-weather)
 1. **React Quiz**: a simple quiz application with fundamentals of React questions
-   1. [Code](https://github.com/vonschappler/react-quiz)
-   1. [Preview](https://vonschappler.github.io/react-quiz)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-quiz)
+   1. [Deployment Preview](https://vonschappler.github.io/react-quiz)
 1. **World Wise**: a simple application to manage travel
-   1. [Code](https://github.com/vonschappler/react-world-wise)
-   1. [Preview](https://vonschappler.github.io/react-world-wise)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-world-wise)
+   1. [Deployment Preview](https://vonschappler.github.io/react-world-wise)
 1. **Redux Bank**: a simple bank application using **Redux Toolkit**
-   1. [Code](https://github.com/vonschappler/react-redux-bank)
-   1. [Preview](https://vonschappler.github.io/react-redux-bank)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-redux-bank)
+   1. [Deployment Preview](https://vonschappler.github.io/react-redux-bank)
