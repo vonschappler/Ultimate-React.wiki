@@ -359,6 +359,8 @@ console.log(newNumbers);
 
 The code for this lesson can be found [here](../tree/main/Section_04/12-immutable-arrays/script.js).
 
+<hr>
+
 ### Promises
 
 In browsers, in order to get data from a external source/API, we usually mae use of the method `fetch()`, which requires as a parameter the URL of the source we wish to request data from.
@@ -380,6 +382,8 @@ fetch(API_URL)
 ```
 
 The code for this lesson can be found [here](../tree/main/Section_04/13-promises/script.js).
+
+<hr>
 
 ### Async/Await
 

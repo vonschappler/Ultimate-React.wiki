@@ -18,13 +18,15 @@ It's important to note that some sections of the course were simply introductory
 
 1. [A First Look at React](./A-First-Look-at-React):
 
-This module features the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app.
+This module focus on the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app.
 
 2. [Review of Essential JavaScript for React](./Review-of-Essential-JavaScript-for-React)
 
 This module focus in making a general overview of some basic JavaScript concepts which are used consistently while writing **React** code.
 
 3. [Working with Components, Props and JSX](./Working-with-Components-Props-and-JSX)
+
+This module focus in presenting the . 
 
 <hr>
 
