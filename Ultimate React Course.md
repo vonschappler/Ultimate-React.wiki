@@ -16,8 +16,8 @@ It's important to note that some sections of the course were simply introductory
 
 ## Section/Modules Listing
 
-1. [A First Look at React](./A%20First%20Look%20at%20React.md)
-    1. This module features the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app
+1. [A First Look at React](./A-First-Look-at-React)
+   1. This module features the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app
 
 <hr>
 
