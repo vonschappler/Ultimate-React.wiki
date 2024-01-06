@@ -16,6 +16,7 @@
 1. [Advanced State Management: The Context API](./Advanced-State-management-the-context-API)
 1. [Performance Optimization and Advanced useEffect](./Performance-optimization-and-advanced-useEffect)
 1. [Redux and Modern Redux Toolkit (with Thunks)](./Redux-and-Modern-Redux-Toolkit-with-Thunks)
+<!--
 1. [React Router with data loading (v6.4+)](./React-Router-with-data-loading)
 1. [Tailwind CSS Crash Course: Styling the App](./Tailwind-CSS-Cracsh-Course-styling-the-app)
 1. [Adding Redux and Advanced React Router](./Adding-Redux-and-advanced-React-Router)
@@ -25,3 +26,4 @@
 1. [Advanced React patterns](./Advanced-React-patterns)
 1. [Implementing more features: Authentication, Dashboard, etc](./Implemeting-more-features-Authentication-Dashboard-etc)
 1. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel)
+   -->

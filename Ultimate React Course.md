@@ -1,6 +1,6 @@
 # Introduction
 
-This wiki was created with a set of personal annotations taken while I was taken the classes from the course **The Ultimate React Course 2024: React, Redux & More**, by **Jonas Schmedtmann**.
+This wiki was created with a set of personal annotations taken while I was taken the classes from the course **The Ultimate React Course 2024: **React**, Redux & More**, by **Jonas Schmedtmann**.
 
 I was innitially taking some personal notes in a single file, which anded too exensive and hard to manage, reason why I decided to convert the set of notes in this wiki.
 
@@ -16,68 +16,74 @@ It's important to note that some sections of the course were simply introductory
 
 ## Section/Modules Listing
 
-1. [A First Look at React](./A-First-Look-at-React):
+1. [A First Look at **React**](./A-First-Look-at-React):
 
-This section focus on the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using create-react-app.
+This section focus on the basic concepts on how to write **React code** injected directly on a HTML file as well as how to create a brand new project using **create-react-app**.
 
-2. [Review of Essential JavaScript for React](./Review-of-Essential-JavaScript-for-React)
+2. [Review of Essential JavaScript for **React**](./Review-of-Essential-JavaScript-for-React)
 
 This section focus in making a general overview of some basic JavaScript concepts which are used consistently while writing **React** code.
 
 3. [Working with Components, Props and JSX](./Working-with-Components-Props-and-JSX)
 
-This section is focused on presenting the concepts of Components, Props and JSX used by React.
+This section is focused on presenting the concepts of Components, Props and JSX used by **React**.
 
 4. [State, Events and Forms: interactive components](./State-Events-and-Forms-interactive-components)
  
-This section is focused on the creation of interactive components in react, by using states, events and forms.
+This section is focused on the creation of interactive components in **React**, by using states, events and forms.
 
-5. [Thinking in React: State Management](./Thinking-in-React-State-management)
+5. [Thinking in **React**: State Management](./Thinking-in-React-State-management)
+
+This section is focused on providing details on how and when use states in **React**.
+
+6. [Thinking in **React**: Components, Composition and Reusability](./Thinking-in-React-Components-Composition-and-Reusability)
+
+This section is focused in creating an application using **Composition**, how to make components reusable, explaining how to split an application into components and how to build layouts using **React**.
 
 
+7. [How **React** works behind the scenes](./How-React-works-behind-the-Scenes)
 
-6. [Thinking in React: Components, Composition and Reusability](./Thinking-in-React-Components-Composition-and-Reusability)
-
-
-
-7. [How React works behind the scenes](./How-React-works-behind-the-Scenes)
-
+This section is focused in presenting the concepts of how **React** works, while discussing concepts such as **instances**, **render phases**, **diffing** and making use of the **key prop** to reset states.
 
 
 8. [Effects and Data Fetching](./Effects-and-Data-Fetching)
 
-
+This section is focused in preseting how to work **Effects and Data Fetching** in **React**.
 
 9. [Custom Hooks, Refs and more State](./Custom-hooks-Refs-and-more-State)
 
+This section is focused in the **creation of custom hooks, refs and states** in **React**.
 
 
-10. [React before hooks: class-based React](./React-before-hooks-class-based-React)
+10. [**React** before hooks: class-based **React**](./React-before-hooks-class-based-React)
 
+This section is focused in presenting how **React** code was written before the hooks implementation.
 
 
 11. [The advanced useReducer hook](./The-advanced-useReducer-hook)
 
+This section is focused in presenting how to use **useReducer** hook in **React**.
 
+12. [**React** Router: building Single-Page Applications (SPA)](./React-Router-Building-Single-page-Applications-SPA)
 
-12. [React Router: Building Single-Page Applications (SPA)](./React-Router-Building-Single-page-Applications-SPA)
+This section is focused on the creation of a single page application (SPA) using the **React Router** 3rd party libary using **Vite**.
 
+13. [Advanced State management: the Context API](./Advanced-State-management-the-context-API)
 
-
-13. [Advanced State Management: The Context API](./Advanced-State-management-the-context-API)
-
-
+This section is focused on presenting use of **Context API** for advanced state managment in **React**.
 
 
 14. [Performance Optimization and Advanced useEffect](./Performance-optimization-and-advanced-useEffect)
 
+This section is focused in presenting **optimization** techniques for **React** applications, by using advanced tools.
 
 
 15. [Redux and Modern Redux Toolkit (with Thunks)](./Redux-and-Modern-Redux-Toolkit-with-Thunks)
 
+This section is focused in presenting the concepts behind **Redux** and **Thunks**, while using the **Modern Redux Toolkit**.
 
-
-16. [React Router with data loading (v6.4+)](./React-Router-with-data-loading)
+<!--
+16. [**React** Router with data loading (v6.4+)](./React-Router-with-data-loading)
 
 
 
@@ -85,7 +91,7 @@ This section is focused on the creation of interactive components in react, by u
 
 
 
-18. [Adding Redux and Advanced React Router](./Adding-Redux-and-advanced-React-Router)
+18. [Adding Redux and Advanced **React** Router](./Adding-Redux-and-advanced-React-Router)
 
 
 
@@ -96,11 +102,11 @@ This section is focused on the creation of interactive components in react, by u
 
 
 
-21. [React Query: managing remote state](./React-Query-managing-remote-state)
+21. [**React** Query: managing remote state](./React-Query-managing-remote-state)
 
 
 
-22. [Advanced React patterns](./Advanced-React-patterns)
+22. [Advanced **React** patterns](./Advanced-React-patterns)
 
 
 
@@ -109,7 +115,7 @@ This section is focused on the creation of interactive components in react, by u
 
 
 
-24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel)
+24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel) -->
 
 
 
@@ -154,11 +160,11 @@ The code for this challenge can be found [here](../tree/main/Challenges/07-curre
 
 The code for this challenge can be found [here](../tree/main/Challenges/08-use-geolocate).
 
-9. React Bank
+9. **React** Bank
 
 The code for this challenge can be found [here](../tree/main/Challenges/09-react-bank).
 
-10. React Quiz
+10. **React** Quiz
 
 The code for this challenge can be found [here](../tree/main/Challenges/10-react-quiz).
 
@@ -174,7 +180,7 @@ The final code for each project developed has its own repository when they reach
 
 The final code presented in the list below also may have differ a bit from the final code presented on this main code repository, since parts of them required some small adaptations in order to work properly with github pages, once their preview are hosted on **Github Pages**. What matters is the concept behind them, so both for that purpose, either the final code of the project inside this main repository or from their indivudal repository can be used as reference to check which **React Concepts** were discussed/taught/learned during the project excecution.
 
-## Projects Listing
+## Main Projects Listing
 
 1. **Pizza Menu**: a simple pizza menu
    1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-pizza-menu)
@@ -191,7 +197,7 @@ The final code presented in the list below also may have differ a bit from the f
 1. **Classy Weather**: a simple weather application to display the weely weather in a given location
    1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-classy-weather)
    1. [Deployment Preview](https://vonschappler.github.io/react-classy-weather)
-1. **React Quiz**: a simple quiz application with fundamentals of React questions
+1. **React Quiz**: a simple quiz application with fundamentals of **React** questions
    1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-quiz)
    1. [Deployment Preview](https://vonschappler.github.io/react-quiz)
 1. **World Wise**: a simple application to manage travel
