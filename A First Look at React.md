@@ -77,7 +77,7 @@ To use "pure React" on any website, the following lines need to be added to the 
 
 then another script below those lines with the react components below it.
 
-The full code for this lesson can be found [here](../Section_03/01-pure-react/).
+The full code for this lesson can be found [here](../tree/main/Section_03/01-pure-react/).
 
 <hr>
 
@@ -127,7 +127,7 @@ npx create-react-app[@version] <project_name>
 
 where, in the command `@version` is the version of create-react-app to be used (as an optional value) and `<project_name>` is the name of the project we are creating.
 
-In this lesson a default application called `pizza-menu` was created and it's files can be found [here](../Section_03/02-pizza-menu).
+In this lesson a default application called `pizza-menu` was created and it's files can be found [here](../tree/main/Section_03/02-pizza-menu).
 
 After the application is created, using
 
