@@ -1,6 +1,4 @@
-<hr>
-
-# Disclaimer:
+### Disclaimer:
 
 Those notes were written while watching the tutorial videos while taking the classes from the online course **The Ultimate React Course 2024: React, Redux & More** on Udemy.
 
