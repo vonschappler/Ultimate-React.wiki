@@ -276,16 +276,15 @@ After passing the store to the application like so, that will us to consume the 
 
 ```javascript
 import { useSelector, useDispatch } from 'react-redux';
-import { changeState_03_04} from './path/to/domainBSlice.js
+import { changeState_03_04 } from './path/to/domainBSlice.js';
 
 function ComponentB() {
   const { state_03, state_04 } = useSelector((store) => store.stateB);
 
-  const dispatch = useDispatch()
+  const dispatch = useDispatch();
 
   const handleUpdate = () => {
-    dispatch(changeState_03_04())
-
+    dispatch(changeState_03_04());
   };
 
   return (

@@ -40,7 +40,7 @@ This object can be "anything", but it's common to make use of the basic format/s
 The **useReducer** is mostly used to manage multiple states at once and a good example of a better use of the **useReducer** is displayed on the code below.
 
 ```javascript
-import {useReducer} from 'react;
+import { useReducer } from 'react';
 
 // some code here...
 const initialState = { count: 0, step: 1 };
@@ -67,8 +67,8 @@ const [state, dispatch] = useReducer(reducer, initialState);
 const { count, step } = state;
 
 const dec = function () {
-    dispatch({ type: 'dec' });
-  };
+  dispatch({ type: 'dec' });
+};
 
 const inc = function () {
   dispatch({ type: 'inc' });

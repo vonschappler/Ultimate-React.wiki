@@ -46,7 +46,7 @@ In order to create event handlers to classes components, we need to define those
 constructor(props) {
   super(props);
   this.state: {count: 0}
-  this.handleDrecrement: this.handleDecrement.bind(this);
+  this.handleDecrement: this.handleDecrement.bind(this);
   this.handleIncrement: this.handleIncrement.bind(this);
   this.handleReset: this.handleReset.bind(this);
 }
