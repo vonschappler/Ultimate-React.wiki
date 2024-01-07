@@ -82,11 +82,11 @@ This section is focused in presenting **optimization** techniques for **React** 
 
 This section is focused in presenting the concepts behind **Redux** and **Thunks**, while using the **Modern Redux Toolkit**.
 
-<!--
 16. [**React** Router with data loading (v6.4+)](./React-Router-with-data-loading)
 
+This section is focused in developing a full aplication from scratch using **React** and **Vite**
 
-
+<!--
 17. [Tailwind CSS Crash Course: Styling the App](./Tailwind-CSS-Cracsh-Course-styling-the-app)
 
 
@@ -206,3 +206,6 @@ The final code presented in the list below also may have differ a bit from the f
 1. **Redux Bank**: a simple bank application using **Redux Toolkit**
    1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-redux-bank)
    1. [Deployment Preview](https://vonschappler.github.io/react-redux-bank)
+1. **Fast Pizza**: a full application built from scratch, using vite
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-fast-pizza)
+   1. [Deployment Preview](https://vonschappler.github.io/react-fast-pizza)

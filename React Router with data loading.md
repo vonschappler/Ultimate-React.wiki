@@ -1,361 +1,528 @@
-### Creating a React Application with Vite:
+### Planning your application:
 
-In order to create a React Application with Vite, the steps below are required:
+When planning small apps with only one page and few feature, planning and building an application consists in basicaly 3 steps:
 
-```powershell
-# Creates the React-Vite application on a specific version
-npm create vite@<version_number>
+1. Break the desired UI into **components**
+1. Desing and build a **static version** (without state)
+1. Think about **state management + data flow**
 
+For real world large application some adaptation is required, which leads us to:
 
-# Creates the React-Vite application on the latest version
-npm create vite@latest
-```
+1. Gathering the application **requirements and features**
+1. Divide the application into **pages**
+   1. Think about the overall and page-level UI
+   1. Break the desired UI into **components**
+   1. Design and build a **static version** (wihout state)
+1. Divide the application into **feature categories**
+   1. Think about **state management + data flow**
+1. Decide on what **libraries** to use (technology decisions, where we decide in which tech the application will be based on)
 
-If promped with a question asking to install vite on your developement machine, press `y` and continue with the process, by providing the project name, framework and variant (aka, file type):
-
-```powershell
-# Framework: React
-# Variant: Javascript
-```
-
-It's important that vite uses the extention `JSX` for react components instead of `JS` as create-react-app.
-
-Remember to navigate to the directory where the project was created and use `npm install` and `npm run dev` in order to install the dependecies required for the project and to run the project after the dependencies instalation is completed.
-
-Also it's important to notice that some aditional configurations may be required:
-
-- ESLint settings:
-
-  a. Run the following command to install eslint dependencies
-
-  ```powershell
-  npm i eslint vite-plugin-eslint eslint-config-react-app -D
-  ```
-
-  b. Edit the file `.eslintrc.cjs` and write the following code inside it:
-
-  ```javascript
-  module.exports = {
-    root: true,
-    env: { browser: true, es2020: true },
-    extends: [
-      'eslint:recommended',
-      'plugin:react/recommended',
-      'plugin:react/jsx-runtime',
-      'plugin:react-hooks/recommended',
-    ],
-    ignorePatterns: ['dist', '.eslintrc.cjs'],
-    parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },
-    settings: { react: { version: '18.2' } },
-    plugins: ['react-refresh'],
-    rules: {
-      'react-refresh/only-export-components': [
-        'warn',
-        { allowConstantExport: true },
-      ],
-      'react/prop-types': 'off',
-      'react/jsx-uses-react': 'warn',
-      'react/jsx-uses-vars': 'warn',
-      'no-unused-vars': [
-        'warn',
-        { vars: 'all', args: 'after-used', ignoreRestSiblings: false },
-      ],
-    },
-  };
-  ```
-
-  c. Create a new file called `.eslintrc.jon` in the root folder of the project with the following contents:
-
-  ```json
-  {
-    "extends": "react-app"
-  }
-  ```
-
-  d. Config the vite application to use ESLint, by editing the file `vite.config.js`, so it looks like to something like:
-
-  ```javascript
-  import { defineConfig } from 'vite';
-  import react from '@vitejs/plugin-react';
-  import eslint from 'vite-plugin-eslint';
-
-  // https://vitejs.dev/config/
-  export default defineConfig({
-    plugins: [react(), eslint()],
-  });
-  ```
+The steps listed above is a rough overview, because as we might expect, in real life, nothing goes that linear, but this overview might help in the process of creating an application.
 
 <hr>
 
-### Concepts of **Routing** and **Single Page** :
+### The steps on details
 
-When it comes to React, routing means matching different **URLs** to different **UI views / components** using what we call as **routes**.
+Using the application built in the section a online pizza order service as an example, we are going to break in the steps mentioned above, so it should help to make easier to understand what each step means.
 
-This enables user to **navigate between different application screens**, using the browser URL, while keeping the UI in sync with the browser URL.
+#### Gathering the application requirements (step 1):
 
-For this, React relies on a 3rd-party library called **React Router**, which is one of the most important part of React developent, because it allows the creating of Single-Page Applications (SPAs).
+This processes consists in colleting the "clients" needs on the aaplication. On our example, our client requested that:
 
-SPAs are aplications executed entrirely on the client (browser), relying heavly on routes. JavaScript (React) is used to update the DOM, meaning that there is no hard loading of the whole page, but simply a rerender of components, making the whole user experience feels like a native app or a desktop application. Note that additional data from any web API can be loaded in this process without any problems, as long as the code written is not forcing a whole page to load itself.
+1. The application to be very simple - the users can order one or more pizzas from a menu
+1. The applicatio does not require any user accounts or login - the users simply put their names before using the app
+1. The pizza menu can be change, so it should be loaded from an API (which on this case was already done)
+1. Users can add multiple pizzas to a cart before ordering
+1. Ordering requires only the user's name, phone number and address
+1. If possible, GPS location should be provided, to make delivery easier
+1. User's can mark their order as "priority" for an additional 20% of the cart price
+1. Orders are made by sending a POST request with the order data (user data + selected pizzas) to the API
+1. Paymentas are made only on delivery, so no payment processing is necessary in the APP
+1. Each order will get a unique ID that should be displayed, so the user can later look up their order based on that ID
+1. Users should be able to mark their order as "priority" even after the order has been placed
 
-In order to use routes in React, the instalation of the 3rd-party library **React Router** is required, as follows:
+From those requirements, even though it's not possible to simply build the accplication, it's possible to think about the necessary features and pages needed by this application.
 
-```powershell
-# To install a specific version
-npm i react-router-dom@<version_number>
+#### Dividing the application and pages and features (steps 2 and 3):
 
-# To install the latest version
-npm i react-router-dom@latest
-```
+After gathering all the information from the (virtual client), it's time to start thinking on how the application will be organized/divided. From the list of requirements desided by the client, it's possible to organize the application in the set of features below.
 
-To define routes in a declarative way, we make use of some React components provided to us by the react-router librabry just installed as indicated above. The snippet of code below, displays how to declare the routes on a React application.
+- Feature categories
+
+  - User
+  - Menu
+  - Cart
+  - Order
+    > Note that all features in the application can be place in one of those derived features from the information gathered above, because this is in essense what the application will be about.
+
+- Necessary pages
+  - Home page (/)
+  - Pizza menu Page (/menu)
+  - Cart Page (/cart)
+  - Placing a new order page (/order/new)
+  - Looking up an order page (/order/:orderID)
+
+When we compare the features categories and the list of necessary pages, we can see how the categories helps us to define which pages we need on our application. That is so, because:
+
+| Feature | Page                                                 |
+| ------- | ---------------------------------------------------- |
+| User    | Homepage (the user will enter their infomation here) |
+| Menu    | Pizza menu                                           |
+| Cart    | Cart page                                            |
+| Order   | Placing an order<br>Looking up an order              |
+
+#### State management (step 3 - continued):
+
+When we look at the features categories, we can clearly see that they match pretty well with the concept of "state domains" or "state slices". So, basically - in this example, there is a global state, and one slice is the User, the other is the Menu and so on.
+
+But the way the state management will be applied on the application will depend on how we classify each one of the possible "slices" of state.
+
+In this case, the best type classification for the states can be:
+
+1. User: **global UI** state (no accounts, so it stays in the application, but it needs to be accessed by other parts of the application)
+1. Menu: **global remote** state (the menu is going to be fetched from an API)
+1. Cart: **global UI** state (the api doesn't need the cart, so it's stored simply in the application)
+1. Order: **global remote** state (the order will be posted to the API)
+
+So basically, the Menu and the Order are remote states, because they "live" inside a API server, while the other two states are UI states, because there no need to pass them to the world outside the application.
+
+> Being able to dicern the types of states help us to chose the libraries/technologies which are going to be used during the development of the application. Also remember ths in real life most of the time these decisions are not taken easly during this stage, but mostly when the aplication is already being created.
+
+#### Taking the Technical decisions (step 4):
+
+Based on all the information gathered from the previous steps, it's time to decide which technologies will be used to build the application. We can organize them into "categories" and for this specific case we can use:
+
+| Category                | Technology   | Reason                                                                                                                                                                                                               |
+| ----------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Routing                 | React Router | Standard for React SPAs                                                                                                                                                                                              |
+| Styling                 | tailwindcss  | Trendy way of styling applications                                                                                                                                                                                   |
+| Remote State Management | React Router | New way of fetching data inside **React Router** - by using the "render-as-you-fetch" approach<br><br> **NOTE**:This is not really a state management state strategy as it does not persist state on the application |
+| UI State Management     | Redux        | State is fairly complex, giving **Redux** a bit of advantage in this particular case                                                                                                                                 |
+
+<hr>
+
+### Structuring the Application
+
+For this project, the preferred file structure was to organize the application into features, so instead of a HUGE FOLDER with all the components, the components and their sungular features will be organized **per-feature**.
+
+Taking this approach allows better coding, because all the correlated files will be centralized, removing the necessicity of "jumping" around the folder structure when coding the application.
+
+It's important to rember that our application may contain some reusable components, and for those, it's advised that we store them inside a folder named UI (or any other name we desire, since this folder is inteded to store reusable components just as buttons, input fields, etc.)
+
+Any reusable code that communicate with an API also can be stored in a separeted folder, usually named "services".
+
+For resusable code which does not create any side effects, we can also create a separated folder. The files sotred in this folder are usually "utility" files, hence the reason why this folder is conventionally named "utils".
+
+<hr>
+
+### Fetching data with React Router 6.4
+
+One of the nice features of **React Router** is the possibility to fetch and post data to forms. In order to do so, after installing the "react-router-dom" package, it's necessary to define our routes using the imported method **createBrowserRouter()**, which receives as arguments an array of objects where each object makes reference to a route.
+
+The snippet of code below shows how to create and use the method mentioned previously.
 
 ```javascript
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import HomePage from 'path/to/HomePage';
-import Component1 from 'path/to/Component1';
-import Component2 from 'path/to/Component2';
-import PageNotFound from 'path/to/PageNotFound';
+// file App.jsx
+
+// other imports
+import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import Component1 from './path/to/Component1';
+import Component2 from './path/to/Component2';
+
+// some other code here
+
+const router = createBrowserRouter([
+  {
+    path: '/component/path',
+    element: <Component1 />,
+  },
+  {
+    path: 'component2/path',
+    element: <Component2 />,
+  },
+]);
 
 function App() {
-  return (
-    <BrowserRouter>
-      <Routes>
-        <Route path='/' element={<HomePage />} />
-        <Route path='relave/path1/from/root' element={<Component1 />} />
-        <Route path='relave/path2/from/root' element={<Component2 />} />
-
-        <Route path='*' element={<PageNotFound />} />
-      </Routes>
-    </BrowserRouter>
-  );
+  return <RouterProvider router={router} />;
 }
 
 export default App;
 ```
 
-Note that the code above is not yet enough for creating a SPA, because the way those routes are defined at this moment will still force a reload of the whole page. In order to fix that, we need to add links between those routes, as displayed below:
+This new way of working with routers is required to enable the data fetching capabilities of **React Router**.
+
+To create nested nested routes, the way we declare the router variable is a bit different as displayed below:
 
 ```javascript
-import { Link } from 'react-router-dom';
+// some code here
 
-function PageNav() {
-  return (
-    <nav>
-      <ul>
-        <li>
-          <Link to='/'>Home</Link>
-        </li>
-        <li>
-          <Link to='/path1/from/root'>Component1</Link>
-        </li>
-        <li>
-          <Link to='/path2/from/root'>Component2</Link>
-        </li>
-      </ul>
-    </nav>
-  );
-}
+const router = createBrowserRouter([
+  {
+    element: <Component />,
+    children: [
+      {
+        path: 'nested-route/component1/path',
+        element: <Component1 />,
+      },
+      {
+        path: 'nested-route/component2/path',
+        element: <Component2 />,
+      },
+    ],
+  },
+]);
 
-export default PageNav;
+// some more coee here
 ```
 
-The code above was added to a reusable **"navigation"** component (which is then imported to each page), but it could also be added manually to all of the pages which need to be loaded with the routes defined in the application. Alternativelly, the component could also be added directly to the application but where to add this component will REALLY depends on how the application is implemented by the developer.
-
-Also notice that the preferrable way to create the "navigation" component is by replacing the `<Link></Link>` to `<NavLink></NavLink>`, so React Router would nicely display which is the current component displayed.
-
-<hr>
-
-### Styling options for React (or React SPAs):
-
-It's important to remember that React "doesn't care" on how we decide to style our aplication and this is why there are so many different options for styling a React application. Most of those styling options are defined by 3rd-party libraries. The most common options are listed below:
-
-1. **Inline CSS** inside each **JSX element**, by using the **style prop**, with a **local scope to the JSX element** and it's based on **CSS**
-1. **CSS or Sass file** as a **external file**, by using the **className prop**, with a **global scope to the whole application** and it's based on **CSS** (this may cause some problems in big projects)
-1. **CSS Modules** as **one external file per component**, by using the **className prop**, with a **local scope to a single component** and it's based on **CSS**
-1. **CSS-in-Js** as a **external file or component file**, by **creating a new component**, with a **local scope to the component** and it's based on **JavaScript**
-1. **Utility-first CSS, such as tailwindcss** inside each **JSX element**, by using the **className prop**, with a **local scope to the JSX element** and it's based on **CSS**
-1. Using UI libraries such as **Material UI**, **Chakra UI** or **Mantine**, for example.
-
-#### Using CSS modules
-
-CSS modules already come installed with both `creact-react-app` and `vite`, so no aditional instalation is necessary. As discussed above, CSS modules are basically a CSS file defined per component. The file created needs to follow a special convention, by naving its name as follows: `Component_Name.module.css`, eg, `PageNavigation.module.css`.
-
-Inside the file we write normal CSS, but with a small ceavat: NO HTML SELECTORS, like for example `<ul>` should be inserted the file. It's really advised to make use of classes only, to ensure that no global selector affect the appliction instead of the single component.
-
-It's important to notice that by doing so,
-
-Then, inside the component, we just import the CSS file created, define the correct `className prop` to where the styles whould be applyed and the styles defined are then applied to the component.
-
-The way to make use of this styling technique is displayed in the code below:
-
-```css
-/* Component.module.css  */
-.ul {
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-}
-```
+And for that to work properly, it's also necessary to make use of the functional component `<Outlet />` on our code, insde the component which will re-render the components from the next router.
 
 ```javascript
-import styles from './Component.module.css';
+// file Component.jsx
+import { Outlet } from 'react-router-dom';
 
 function Component() {
-  return (
-    <ul className={styles.ul}>
-      <li>List item 1</li>
-      <li>List item 2</li>
-      <li>List item 3</li>
-    </ul>
-  );
+  return <Outlet />;
 }
 
 export default Component;
 ```
 
+Technically, when we nest routes using **React Router** (as done above with the nested routes) and the parent component does not have a path, this is called **layout route**.
+
 <hr>
 
-### Nested routes and Index route:
+### Loaders
 
-Nested routes used when part of the UI needs to be controlled by a part of the URL. A nested rounte than exists when a URL changes subs components displayed inside a bigger component.
+The concept of loaders was introduced in React Router 6.4. With this concept it's possible to fetch some specific data within routes, as soon as our application reaches a route which requires data fetching.
 
-Nested routes are declared inside an already existing route, just like displayed in the snippets of code below:
+In our code we define some fetching funcions, called "**loader functions**" to then pass those functions inside the router variable, enabling routes defined there to access one or more loader functions, which will fetch data when/if necessary, which will will then provide the date loaded to the component which needs to have access to the fetched data.
+
+> By convension, these **loader functions** are created inside the page/component file which will require that data fetching.
+
+The snippets of code below examplifies how to work with those loader:
 
 ```javascript
-// App.jsx
-// some code here...
-<Route path='path/to/parent/component' element={<ParentComponent />}>
-  {/* defines the index route, aka the default children element to be rendered */}
-  <Route index={<DefaultChildElement />} />
-  <Route
-    path='path/to/child1/component/relative/to/parent'
-    element={<Child1Component />}
-  />
-  <Route
-    path='path/to/child2/component/relative/to/parent'
-    element={<Child2Component />}
-  />
-</Route>
+// file services/api.js
+
+// some code here
+export async function getData() {
+  const res = await fetch(`path/to/api`);
+
+  if (!res.ok) throw Error('Failed getting data');
+
+  const { data } = await res.json();
+  return data;
+}
+
+export async function getDataWithParams(param) {
+  const res = await fetch(`path/to/api/${param}`);
+
+  if (!res.ok) throw Error('Failed getting data');
+
+  const { data } = await res.json();
+  return data;
+}
 
 // some more code here
 ```
 
 ```javascript
-// ParentComponent.jsx
+// file ComponentWithFetching.jsx
+import { useLoaderData } from 'react-router-dom';
+import { getData, getDataWithParams } from 'path/to/services/api';
 
-import { Outlet } from 'react-router-dom';
-// other required imports
+function ComponentWithFetching() {
+  const data = useLoaderData();
+  return (
+    // this is just an example of what can be done with the fetched data.
+    <ul>
+      {data.map((item) => (
+        return <li key={item.uniqueValue}>{JSON.stringify(item)} </li>;
+      ))}
+    </ul>
+  );
+}
 
-function ParentComponent() {
-  // some code here
+// By convension, the loader function is called loader
+export async function loader() {
+  const data = await getData();
+  return data;
+}
+
+export async function loaderWithParams({parmams}) {
+  const data = await getDataWithParams(params.value);
+  return data;
+}
+
+export default ComponentWithFetching;
+```
+
+```javascript
+// file App.jsx
+
+// some code here
+
+// It may be necessary to rename the loader during the import in cases where many loaders are going to be required in different components
+import ComponentWithFetching, {
+  loader as customLoader,
+  loaderWithParams as customLoaderWithParams,
+} from 'path/to/ComponentWithFetching';
+
+const router = createBrowserRouter([
+  {
+    element: <Component />,
+    children: [
+      {
+        path: 'nested-route/component1/path',
+        element: <Component1 />,
+      },
+      {
+        path: 'nested-route/component2/path',
+        element: <Component2 />,
+      },
+      {
+        path: 'nested-route/fetch-component/path',
+        element: <ComponentWithFetching />,
+        loader: customLoader,
+      },
+      {
+        path: 'nested-route/fetch-component/path/:value',
+        element: <ComponentWithFetching />,
+        loader: customLoaderWithParams,
+      },
+    ],
+  },
+]);
+
+// some more code here
+```
+
+<hr>
+
+### Error Handling
+
+In order to handle errors using the new features of **React Router**, which will render an "Error component", we need to specify that component on the router definition, as displayed below. Notice that we can place the **errorElement** property for the router either on a parent component or a child component.
+
+Just keep in mind that if the errorElement property is placed only in the parent component for the case of nested routes, **all the application will be replaced** by that the component rendered on errors, instead of inside the base layout component provided by the **parent layout route**.
+
+```javascript
+// some code here
+import ErrorComponent from 'path/to/ErrorComponent';
+
+const router = createBrowserRouter([
+  {
+    element: <Component />,
+    errorElement: <ErrorComponent />,
+    children: [
+      {
+        path: 'nested-route/component1/path',
+        element: <Component1 />,
+      },
+      {
+        path: 'nested-route/component2/path',
+        element: <Component2 />,
+      },
+      {
+        path: 'nested-route/fetch-component/path',
+        element: <ComponentWithFetching />,
+        loader: customLoader,
+        errorElement: <ErrorComponent />,
+      },
+      {
+        path: 'nested-route/fetch-component/path/:value',
+        element: <ComponentWithFetching />,
+        loader: customLoaderWithParams,
+      },
+    ],
+  },
+]);
+// some more code here
+```
+
+<hr>
+
+### Sending data to the server
+
+Actions allows us to write or mutate data on servers, using **actions frunctions and forms** which are linked to the routes, in a way similar to what is done with loaders.
+
+In order to make use of this feature, both a form and an action should be added to the component(s) which can send data to a server.
+
+The snippets of code below is a simple example on how to use this implementation for sending data to a server using **React Router 6.4**:
+
+```javascript
+// file services/api.js
+
+// some code here
+export async function postData(formData) {
+  try {
+    const res = await fetch(`path/to/api/`, {
+      method: 'POST',
+      body: JSON.stringify(formData),
+      headers: {
+        'Content-Type': 'application/json',
+      },
+    });
+
+    if (!res.ok) throw Error();
+    const { data } = await res.json();
+    return data;
+  } catch {
+    throw Error('Failed posting data');
+  }
+}
+
+// some more code here
+```
+
+```javascript
+// file ComponentWithForm.jsx
+
+import { Form, redirect } from 'react-router-dom';
+import { postData } from 'path/to/services/api';
+
+function ComponentWithForm() {
   return (
     <div>
-      {/*some more code here*/}
-      <Outlet />
-      {/*some more code here*/}
+      {/* it's optional to set the action attribute, because React Router will match it automatically, as long as this structure is followed */}
+      {/* <Form method='POST' action='/path/to/ComponentWithForm/route'> */}
+      <Form method='POST'>
+        <div>
+          <label>Input Label</label>
+          <input type='text' name='input' required />
+        </div>
+        <div>
+          {/* this can be used in case we wish to insert on the formData some hidden infornation */}
+          <input type='hidden' name='hiddenField' />
+          <button>Submit</button>
+        </div>
+      </Form>
     </div>
   );
 }
 
-export default ParentComponent;
+export async function action({ request }) {
+  // these two lines will remain the same, unless something changes on the browser API, since they are Browser API related methods
+  const formData = await request.formData();
+  const data = Object.fromEntries(formData);
+
+  // any logical processing of the data should be done here
+  const newData = await postData(data);
+
+  // this is used if we wish to redirect the user to a page overview of the newly created data
+  return redirect(`/nested-route/fetch-component/path/${newData.value}`);
+}
+
+export default ComponentWithForm;
 ```
-
-<hr>
-
-### URL's as state management
-
-The URL is an excellent place to store UI states (states what would alter how the UI should look like) and can be used as an alternative to **useState** in some situations such as: opening and closing panels, selected list item, list sorting order, applied filter, etc.
-
-Some advantages of using URL as a state managment are:
-
-1. This is an easy way to store state in a global place which all components in the app have access.
-1. It's a good way to "pass" data from one page to another
-1. Makes possible to bookmark and share the page with the exact UI state it had when bookmarking the URL.
-
-To sotre states using URLs, we make use of the params pr query strings associated to a spepcific path that points to a component.
-
-```powershell
-https://www.mysite.com/app/greet/pt?mygreeting=hello
-
-# app/greet points to the component path "app/greet"
-# pt is a param of the URL (useful to pass data to the next page)
-# mygreeting=hello is a query string (useful to store gobal states)
-```
-
-To make use of this technique, three steps are required:
-
-- Create a new route (can be either a nested route or not - it depends on the application):
 
 ```javascript
-// some code here...
-<Route path='path/to/compoment/:paramName' element={compoment} />
-// some more code here...
-```
-
-- Link the new route:
-
-```javascript
-// some code here...
-<Link to='paramName?stateVar1=stateVal1&stateVar2=stateVal2' />
-// some more code here...
-```
-
-- Read the state from the new route, making use of the useParams hook, provided by **React Router**, where the use of those params are necessary
-
-```javascript
-// react imports
-import { useParams, useSearchParams } from 'react-router-dom';
-
-// some code here...
-// access the param part of the URL
-const { paramName } = useParams();
-console.log(paramName);
-
-// access the query string of the URL
-const [seachParams, setSearchParams] = useSearchParams();
-const stateVal1 = searchParams.get('stateVal1');
-const stateVal2 = searchParams.get('stateVal2');
-console.log({ stateVal1, stateVal2 });
-// some more code here...
-```
-
-<hr>
-
-### Programmatic imperative navigation **useNavigate** custom hook:
-
-Programmatic navigation means navigating (imperativelly) to a specific link without the necessity of an user to interact with the UI to enter that link. A common use case of behavior is right after submiting a form, because most of the times we with to send the user to a different page, without the need of clicking links.
-
-The best way of making use of this hook is by attaction the returned function which "redirects" the URL to a different one inside an event handler, like a button click - for example, as displayed below:
-
-```javascript
-// react imports...
-import { useNavigate } from 'react-router-dom';
-// other imports...
-
-const navigate = useNavigate();
-
-//some code here
-
-// navigates to a specific url
-<button onClick={() => navigate('new/url')}>Click me!</button>;
-
-// navigates back in history
-<button onClick={() => navigate(-1)}>Go back</button>;
-```
-
-<hr>
-
-### Programmatic declarative navigation with `<Navigate />`:
-
-The `<Navigate>` component is not used anymore after the custom hook **useNavigate** was implement on React. Although there are some specific use cases where making use of this component can be done, and that's mostly inside nested routes, such as displayed below:
-
-```javascript
+// file App.jsx
 // some code here
+import ComponentWithForm, {
+  action as customPostData,
+} from 'path/to/ComponentWithForm';
 
-// the use of replace will allow to "move back" on history, if necessary
-<Route element={<Navigate replace to='path/to/redirect' />} />
+const router = createBrowserRouter([
+  {
+    element: <Component />,
+    errorElement: <ErrorComponent />,
+    children: [
+      {
+        path: 'nested-route/component1/path',
+        element: <Component1 />,
+      },
+      {
+        path: 'nested-route/component2/path',
+        element: <Component2 />,
+      },
+      {
+        path: 'nested-route/fetch-component/path',
+        element: <ComponentWithFetching />,
+        loader: customLoader,
+        errorElement: <ErrorComponent />,
+      },
+      {
+        path: 'nested-route/fetch-component/path/:value',
+        element: <ComponentWithFetching />,
+        loader: customLoaderWithParams,
+      },
+      {
+        path: 'nested-route/post-component/path/',
+        element: <ComponentWithForm />,
+        action: customPostData,
+      },
+    ],
+  },
+]);
 
-//some more code here
+// some more code here
 ```
 
-This component can be seen as a "redirect" component, because as soon as a specific path is reached, that will automatically "redirect" to the path specified as the `to` property of the `<Navigate />` component.
+<hr>
+
+### Error handling with actions
+
+Error handling in actions are made inside the action that submits the form data to the server. Errors can be triggered so a form is valdiaded before being submitted to the server, preventing errors when inserting new data into a server.
+
+This is made by adding an **errors** object inside the action function, with the standards of what the form should expect as inputs to the fields and what the server should expect as processed data sent by the action.
+
+The snippets of code below are an example of how to work with this error handling technique, using **React Router 6.4** :
+
+```javascript
+// file ComponentWithForm.jsx
+
+// file ComponentWithForm.jsx
+
+import { Form, redirect, useNavigation, useActionData } from 'react-router-dom';
+import { postData } from 'path/to/services/api';
+
+function ComponentWithForm() {
+  const navigation = useNavigation();
+  const isSubmitting = navigation.state === 'submitting';
+  const formErrors = useActionData();
+  return (
+    <div>
+      {/* it's optional to set the action attribute, because React Router will match it automatically, as long as this structure is followed */}
+      {/* <Form method='POST' action='/path/to/ComponentWithForm/route'> */}
+      <Form method='POST'>
+        <div>
+          <label>Input Label</label>
+          <input type='text' name='input' required />
+        </div>
+        <div>
+          {/* this can be used in case we wish to insert on the formData some hidden infornation */}
+          <input type='hidden' name='hiddenField' />
+          <button disabled={isSubmitting}>
+            {isSubmitting
+              ? `Please wait while your data is being processed...`
+              : `Submit form`}
+          </button>
+        </div>
+      </Form>
+    </div>
+  );
+}
+
+export async function action({ request }) {
+  // these two lines will remain the same, unless something changes on the browser API, since they are Browser API related methods
+  const formData = await request.formData();
+  const data = Object.fromEntries(formData);
+  // any logical processing of the data should be done here
+
+  const errors = {};
+  // note that here in this example, we are using a general validation condition instead of declaring a specific one, because any valid validation logic can be inserted here
+  if (validationCondition) {
+    errors.validadionFieldReason = `Error message to be rendered`;
+  }
+
+  if (Object.keys(errors).length > 0) return errors;
+
+  const newData = await postData(data);
+
+  // this is used if we wish to redirect the user to a page overview of the newly created data
+  return redirect(`/nested-route/fetch-component/path/${newData.value}`);
+}
+
+export default ComponentWithForm;
+```
