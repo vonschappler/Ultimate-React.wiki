@@ -1,4 +1,4 @@
-### Rendering Root and Strict Mode
+## Rendering Root and Strict Mode
 
 The basic code to create and render any React application in scrict mode is displayed below. Note that React Strict Mode is used as developer tool for hightliing bugs and issues inside the React application codebase, provinding warnings as feedbacks for errors, without affecting the result, because will not render any visible UI.
 
@@ -20,7 +20,7 @@ root.render(
 
 <hr>
 
-### Debugging React code
+## Debugging React code
 
 Steps for debugging:
 
@@ -35,7 +35,7 @@ Steps for debugging:
 
 <hr>
 
-### React components
+## React components
 
 React applications are entriely made of components, which are building blocks of an User Interface (UI). In technical terms, React renders components all together into that UI.
 
@@ -49,7 +49,7 @@ Components trees always help on how to break down UIs into components, helping i
 
 <hr>
 
-### Creating and Reusing components
+## Creating and Reusing components
 
 In React, components are functions. Thise functions are defined as components when they:
 
@@ -86,7 +86,7 @@ function App() {
 
 <hr>
 
-### What is JSX?
+## What is JSX?
 
 JSX is a **declerative** syntax to **describe** what components **look like** and **how they work**. Each component must return a block of JSX.
 
@@ -94,7 +94,7 @@ This syntax allow devs to combine embed **JavaScript**, **CSS**, and **other Rea
 
 The HTML code inside the JSX syntax gets converted into a **React.createElement** function call by a tool caled **Babel** which is added whenever a new project is created with the command `npm create-react-app <project_name>`.
 
-#### Diferences between declarative and imperative programming
+### Diferences between declarative and imperative programming
 
 - Imperative (describes step-by-step what we want to see and how to do it):
   - Requires manually DOM element selection, manipulation and transversing
@@ -106,7 +106,7 @@ The HTML code inside the JSX syntax gets converted into a **React.createElement*
 
 <hr>
 
-### JavaScript logic in components
+## JavaScript logic in components
 
 Because Components are written as JavaScript functions, it's possible to add any logic inside them. The code below shows a simple example of this.
 
@@ -121,7 +121,7 @@ function Title() {
 
 <hr>
 
-### Separation of Concerns
+## Separation of Concerns
 
 At the rise of Interactive SPAs (single page application):
 
@@ -139,7 +139,7 @@ React then:
 
 <hr>
 
-### Styling components on React
+## Styling components on React
 
 React "does not care" on how any component is styled. This means that styles can be applied to component in many ways:
 
@@ -183,7 +183,7 @@ function App() {
 
 <hr>
 
-### Passing and Receiving props
+## Passing and Receiving props
 
 Props can be defined as communication between parent and child components. This is the way of passing data betwen those components being part of one of the fundamentals of React.
 
@@ -208,7 +208,7 @@ function App() {
 
 <hr>
 
-### Props, Immutability and One-Way data flow
+## Props, Immutability and One-Way data flow
 
 Props are used to pass data from **parent components** to **child components**. They are an essential tool use for customization and configuration of components. Anything accecpted by JavaScript code can be passed as a prop: values, arrays, strings, objects, functions and **even** other components.
 
@@ -234,7 +234,7 @@ The reasons for this:
 
 <hr>
 
-### Rules of JSX
+## Rules of JSX
 
 - General rules:
   - JSX works similar to HTML, with a possibility of adding JavaScript to it, using `{}` (mostly on text and attributes)
@@ -245,7 +245,7 @@ The reasons for this:
 
 <hr>
   
-### Rendering lists
+## Rendering lists
 
 Rendering a list is on it's simplest definition the rendering of components based on data provided in the form of an array, allowing to insert them dynamically on the application.
 
@@ -267,7 +267,7 @@ function Greetings() {
 
 <hr>
 
-### Conditional Rendering
+## Conditional Rendering
 
 Coditional rendering is all about telling React how and if a component or JSX will be rendered based on a state/prop. This can be achived in three diferent ways:
 
@@ -329,7 +329,7 @@ function TimeOfDay() {
 
 <hr>
 
-### Extracting JSX into new components
+## Extracting JSX into new components
 
 Extracting JSX into new components helps to keep the code cleaner and it's really useful when a certain component starts getting too big.
 
@@ -337,7 +337,7 @@ If the extracted component depends on states / pieces of data, the functional cr
 
 <hr>
 
-### Destructuring Props
+## Destructuring Props
 
 To destructure a prop, all that is required is to pass over the prop name passed to a component as a destructured object to the function that defines the component. The code below is a small example of how to do that.
 
@@ -366,7 +366,7 @@ function TimeOfDay() {
 
 <hr>
 
-### React Fragments
+## React Fragments
 
 React framents are used when we wish to render two or more components separatedly, by grouping them into a "virtual div".
 
@@ -399,7 +399,7 @@ As a general convention, `<React.Fragment>` is mostly used when rendering **list
 
 <hr>
 
-### Setting Classes and Text Conditionally
+## Setting Classes and Text Conditionally
 
 The best way to set Classes and text condittionaly is by making use of the ternary operator.
 

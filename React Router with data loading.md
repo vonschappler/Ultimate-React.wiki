@@ -1,4 +1,4 @@
-### Planning your application:
+## Planning your application:
 
 When planning small apps with only one page and few feature, planning and building an application consists in basicaly 3 steps:
 
@@ -21,11 +21,11 @@ The steps listed above is a rough overview, because as we might expect, in real 
 
 <hr>
 
-### The steps on details
+## The steps on details
 
 Using the application built in the section a online pizza order service as an example, we are going to break in the steps mentioned above, so it should help to make easier to understand what each step means.
 
-#### Gathering the application requirements (step 1):
+### Gathering the application requirements (step 1):
 
 This processes consists in colleting the "clients" needs on the aaplication. On our example, our client requested that:
 
@@ -43,7 +43,7 @@ This processes consists in colleting the "clients" needs on the aaplication. On 
 
 From those requirements, even though it's not possible to simply build the accplication, it's possible to think about the necessary features and pages needed by this application.
 
-#### Dividing the application and pages and features (steps 2 and 3):
+### Dividing the application and pages and features (steps 2 and 3):
 
 After gathering all the information from the (virtual client), it's time to start thinking on how the application will be organized/divided. From the list of requirements desided by the client, it's possible to organize the application in the set of features below.
 
@@ -71,7 +71,7 @@ When we compare the features categories and the list of necessary pages, we can 
 | Cart    | Cart page                                            |
 | Order   | Placing an order<br>Looking up an order              |
 
-#### State management (step 3 - continued):
+### State management (step 3 - continued):
 
 When we look at the features categories, we can clearly see that they match pretty well with the concept of "state domains" or "state slices". So, basically - in this example, there is a global state, and one slice is the User, the other is the Menu and so on.
 
@@ -88,7 +88,7 @@ So basically, the Menu and the Order are remote states, because they "live" insi
 
 > Being able to dicern the types of states help us to chose the libraries/technologies which are going to be used during the development of the application. Also remember ths in real life most of the time these decisions are not taken easly during this stage, but mostly when the aplication is already being created.
 
-#### Taking the Technical decisions (step 4):
+### Taking the Technical decisions (step 4):
 
 Based on all the information gathered from the previous steps, it's time to decide which technologies will be used to build the application. We can organize them into "categories" and for this specific case we can use:
 
@@ -101,7 +101,7 @@ Based on all the information gathered from the previous steps, it's time to deci
 
 <hr>
 
-### Structuring the Application
+## Structuring the Application
 
 For this project, the preferred file structure was to organize the application into features, so instead of a HUGE FOLDER with all the components, the components and their sungular features will be organized **per-feature**.
 
@@ -115,7 +115,7 @@ For resusable code which does not create any side effects, we can also create a 
 
 <hr>
 
-### Fetching data with React Router 6.4
+## Fetching data with React Router 6.4
 
 One of the nice features of **React Router** is the possibility to fetch and post data to forms. In order to do so, after installing the "react-router-dom" package, it's necessary to define our routes using the imported method **createBrowserRouter()**, which receives as arguments an array of objects where each object makes reference to a route.
 
@@ -192,7 +192,7 @@ Technically, when we nest routes using **React Router** (as done above with the 
 
 <hr>
 
-### Loaders
+## Loaders
 
 The concept of loaders was introduced in React Router 6.4. With this concept it's possible to fetch some specific data within routes, as soon as our application reaches a route which requires data fetching.
 
@@ -300,7 +300,7 @@ const router = createBrowserRouter([
 
 <hr>
 
-### Error Handling
+## Error Handling
 
 In order to handle errors using the new features of **React Router**, which will render an "Error component", we need to specify that component on the router definition, as displayed below. Notice that we can place the **errorElement** property for the router either on a parent component or a child component.
 
@@ -342,7 +342,7 @@ const router = createBrowserRouter([
 
 <hr>
 
-### Sending data to the server
+## Sending data to the server
 
 Actions allows us to write or mutate data on servers, using **actions frunctions and forms** which are linked to the routes, in a way similar to what is done with loaders.
 
@@ -461,7 +461,7 @@ const router = createBrowserRouter([
 
 <hr>
 
-### Error handling with actions
+## Error handling with actions
 
 Error handling in actions are made inside the action that submits the form data to the server. Errors can be triggered so a form is valdiaded before being submitted to the server, preventing errors when inserting new data into a server.
 

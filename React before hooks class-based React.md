@@ -1,4 +1,4 @@
-### A bit of history:
+## A bit of history:
 
 Before 2019, components in React were written as classes with a `render()` function, responsible for displaying the component on screen, just like displayed in the "barebones"code for a simple counter below.
 
@@ -135,7 +135,7 @@ class Counter extends React.Component {
 export default Counter;
 ```
 
-#### Differences between functional components and class components:
+### Differences between functional components and class components:
 
 |                            | **Function Components**                                                                                                                                                                                                             | **Class Components**                                                   |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -148,7 +148,7 @@ export default Counter;
 | Returning JSX              | Return the JSX from function                                                                                                                                                                                                        | Return JSX from `render()` method                                      |
 | Advantages                 | <ul><li>Easier to build (less boilerplate code)</li><li>Cleaner clode: `useEffect` combines all lifecycle-related code in a single place</li><li>Easier to share stateful logic</li><li>No need to use the `this` keywork</li></ul> | <ul><li>Lifecyle might be easier to understand for beginners</li></ul> |
 
-#### Component lifecycle in class components:
+### Component lifecycle in class components:
 
 They are special methods that all methods that each react component has access to, so we can manage side effects on each point of the componet lifecycle.
 

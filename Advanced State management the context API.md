@@ -1,4 +1,4 @@
-### The **Context API**:
+## The **Context API**:
 
 The Context API can be used to solve the problem known **prop drilling** which is better exemplied as passing a prop from a parent component to a deeply nested child compoment.
 
@@ -20,7 +20,7 @@ Note that because this value is shared between multiple consumers, it means that
 
 <hr>
 
-### Creating and providing a **Context**:
+## Creating and providing a **Context**:
 
 In order to create a context, firt we need to notice that that is done by calling the **createContext** function import from React, which will return a "component" with the values that we need to share between the subscribers of this context.
 
@@ -136,7 +136,7 @@ It's HIGHLY advisable that contexts are created only including "props" which are
 
 <hr>
 
-### Context API and state management:
+## Context API and state management:
 
 States can be classified into terms of accessibility or domain.
 
@@ -145,7 +145,7 @@ States can be classified into terms of accessibility or domain.
   - Global state: needed by many components and it's accessible to all components in the application
 - Domain - Remote state: application data from a remote server (API) usually is asynchrownous because they may need refetching and updating by the use of some specialized tools - UI state: everything else, like for example, theme, filters, form data, etc - usually synchronous and stored in the application, being easy to manage because this do not interact with any server
 
-#### State placement options:
+### State placement options:
 
 |                  | Tools used                                       | When to use                               |
 | ---------------- | ------------------------------------------------ | ----------------------------------------- |

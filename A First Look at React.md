@@ -1,4 +1,4 @@
-### Why front-end frameworks exist?
+## Why front-end frameworks exist?
 
 At the begin, all sites were made using the server-side rendring, where all the code (views/templates and data) where stored and joint together on the server and a set of files were sent to the client as HTML, CSS and JavaScript files. An example for site made this way is **WordPress** and a common library common by that time was **jQuery** which made JavaScript complatible with most browsers.
 
@@ -17,7 +17,7 @@ So, with based on the considerations above, it's reasonable to say that front-en
 
 <hr>
 
-### What is React?
+## What is React?
 
 React is a extremely popular declarative, component-based state-driven JavaScript library for building user interfaces, created by Facebook.
 
@@ -29,13 +29,13 @@ React is a extremely popular declarative, component-based state-driven JavaScrip
 
 In short, React renders components on a webpage (UI) baded on their current state while keeping this UI in sync with the state by "**reacting**" to those state changes.
 
-### Setting up the development environment
+## Setting up the development environment
 
 - Adivised code editor: Visual Studio Code
 - Advised browser: Chrome
 - Advised Node version: 18+
 
-#### VS Code extensions and settings:
+### VS Code extensions and settings:
 
 <details>
 <summary>Extensions</summary>
@@ -60,7 +60,7 @@ In short, React renders components on a webpage (UI) baded on their current stat
 
 <hr>
 
-### "Pure React" (using React inside HTML)
+## "Pure React" (using React inside HTML)
 
 To use "pure React" on any website, the following lines need to be added to the HTML file:
 
@@ -81,13 +81,13 @@ The full code for this lesson can be found [here](../tree/main/Section_03/01-pur
 
 <hr>
 
-### React official documentation
+## React official documentation
 
 The React documentation can be found at [react.dev](https://react.dev)
 
 <hr>
 
-### Setting up a React Application
+## Setting up a React Application
 
 Options on how to setup a React projects:
 
@@ -115,7 +115,7 @@ Options on how to setup a React projects:
 
 <hr>
 
-### First "real" Application using React
+## First "real" Application using React
 
 In order to start a React application using, first it's necessary to navitage to the folder where we wish to create the app, using a terminal / command prompt.
 

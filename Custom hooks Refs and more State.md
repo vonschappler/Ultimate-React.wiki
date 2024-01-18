@@ -1,4 +1,4 @@
-### Rules of React Hooks:
+## Rules of React Hooks:
 
 React hooks are spcial built-in function what allows us to "hook" into some React internal mechanisms. We can define it better as APIs that allows us to:
 
@@ -43,7 +43,7 @@ The simple rules of hooks:
 
 <hr>
 
-### **useState** hook in details:
+## **useState** hook in details:
 
 The initial values passed inside the **useState** hook just matter during the initial render of a component.
 
@@ -143,7 +143,7 @@ setCount2 ((c) => c + 1);
 
 <hr>
 
-### **useRef** in details:
+## **useRef** in details:
 
 Let's assume we need to set focus over a DOM element with a class of `search`. If we make use of the current knowlege we have, it could be done by adding something like the snippet bellow to our code.
 
@@ -182,7 +182,7 @@ Refs are mainly used for data which are not rendered. They usually appear in eve
 
 One important aspect of ref is that we are not allowed write or read the `.current` in render logic, like we do with states. That would create undesireable side effects and to avoid those, the best way to work with those mutations to refs is inside a **useEffect** hook.
 
-##### Comparing states and refs:
+### Comparing states and refs:
 
 | **HOOK**   | **Pessists on renders?** | **Updates causes re-render?** | **Is immutable?** | **Has asynchronous updates?** |
 | ---------- | ------------------------ | ----------------------------- | ----------------- | ----------------------------- |
@@ -191,7 +191,7 @@ One important aspect of ref is that we are not allowed write or read the `.curre
 
 <hr>
 
-### Custom hooks:
+## Custom hooks:
 
 React is all about reusability and in React there are two things that we can reuse. Parts of the UI by creating components and logic.
 

@@ -1,4 +1,4 @@
-### Components, Instances and Elements:
+## Components, Instances and Elements:
 
 Components can be defined as the description of a piece of UI, with the main function of returning a React element (or element tree), usually written in JSX.
 
@@ -14,7 +14,7 @@ DOM elements are the visual representation of a component instance in the browse
 
 <hr>
 
-### How Rendering works
+## How Rendering works
 
 In React, rendering is NOT updating the DOM or displaying elements on the screen. Rendering only happens internally, not producing visual changes in the UI.
 
@@ -32,7 +32,7 @@ Keep in mind that those renders are not triggered immediatelly, but they are sch
 
 <hr>
 
-### Render phase in details
+## Render phase in details
 
 React's rendering is based on the idea of Virtual DOM, where all React elements are placed.
 
@@ -54,7 +54,7 @@ The new virtual DOM will be then reconciliated and compared (using a process cal
 
 <hr>
 
-### Commit phase in details:
+## Commit phase in details:
 
 The commit phase is a synchronous process, updating the DOM all at once, so no partial results are displayed in the UI. This phase happens right after the render phase, where, now, React takes the list of DOM updates and "flush" it to the DOM, making the updated fiber tree the "new" current fiber tree for the next render cycle.
 
@@ -71,7 +71,7 @@ Examples of renderers:
 
 <hr>
 
-### How Diffing works:
+## How Diffing works:
 
 Diffing uses 2 fundamental rules:
 
@@ -142,7 +142,7 @@ Those two process, because they mutate the fiber tree instead of re-creating it 
 
 <hr>
 
-### The key prop
+## The key prop
 
 The key prop is a special prop we use to tell the diffing algorithim that an element is unique, allowing React to make distinctions between multiple instances of the same component type.
 
@@ -157,7 +157,7 @@ Now, if the key prop is changed across renders (called **changing key**), the el
 
 <hr>
 
-### How render works:
+## How render works:
 
 React components have two types of logics:
 
@@ -189,7 +189,7 @@ With this in mind, it's time to review the rules for render logic:
 
 <hr>
 
-### Batching state upates:
+## Batching state upates:
 
 In order to understand how React "batch" state updates, let's chack the snipet of code below:
 
@@ -225,7 +225,7 @@ const resetStates = () => {
 
 <hr>
 
-### How events works:
+## How events works:
 
 Events are not triggered on the target itself - they are genereated on the top of a DOM tree and travel all the way from top to bottom of the tree until it reached the target element, on what is called **capturing phase** and move all the way back to the top of the tree on what we call **bubbling phase**.
 
@@ -254,19 +254,19 @@ In React:
 - If an event needs to be captured during the capture phase, just add "Capture" to the handler, eg. onClickCapture
 <hr>
 
-### Frameworks vs Libraries:
+## Frameworks vs Libraries:
 
-#### Frameworks ("all-in-one kit")
+### Frameworks ("all-in-one kit")
 
 - A framework includes everything necessary to build a complete application
 - You are stuck the framework tools and conventions
 
-#### Library
+### Library
 
 - Offers the freedom to pick only the required external (3rd-party) libraries required on the application we desire to build
 - You need to **research**, **download**, **learn** and **stay up-to-date** with multiple external libraries
 
-#### React Ecosystem:
+### React Ecosystem:
 
 1.  Routing: **React Router**, React Location
 1.  HTTP requests: **Js fetch()**, Axios

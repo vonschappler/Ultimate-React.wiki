@@ -84,12 +84,13 @@ This section is focused in presenting the concepts behind **Redux** and **Thunks
 
 16. [**React** Router with data loading (v6.4+)](./React-Router-with-data-loading)
 
-This section is focused in developing a full aplication from scratch using **React** and **Vite**
+This section is focused in developing a full aplication from scratch using **React** and **Vite**.
+
+17. [**Tailwind CSS** Crash Course: Styling the App](./Tailwind-CSS-Crash-Course-styling-the-app)
+
+This section is focused in creating the styling of the previously developed project using **Tailwind CSS**.
 
 <!--
-17. [Tailwind CSS Crash Course: Styling the App](./Tailwind-CSS-Cracsh-Course-styling-the-app)
-
-
 
 18. [Adding Redux and Advanced **React** Router](./Adding-Redux-and-advanced-React-Router)
 

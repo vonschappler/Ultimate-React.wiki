@@ -1,4 +1,4 @@
-### How to Split an UI into Components?
+## How to Split an UI into Components?
 
 - Components side matters:
   1. Making "huge" components is bad because:
@@ -40,7 +40,7 @@ Some guidelines to help in answering the questions above:
 
 <hr>
 
-### Component Categories:
+## Component Categories:
 
 There are three main categories of components:
 
@@ -61,13 +61,13 @@ There are three main categories of components:
 
 <hr>
 
-### Prop Drilling:
+## Prop Drilling:
 
 Prop Drilling was already discussed in this course, but as recap, this happens when "sibling" components share one or more states, requiring us to "lift" these states into the common parent, passing them as props to the components which make use of the state.
 
 <hr>
 
-### Component Composing
+## Component Composing
 
 Component composution is the technique used to create more reausable components, by passing inside and to the parent component the **children** prop, as already discussed in this course, using the opening and closing tags for the parent component, leaving a "blank" area which will be filled with the children passed.
 
@@ -127,7 +127,7 @@ function App() {
 
 <hr>
 
-### Props as Component API:
+## Props as Component API:
 
 Separing the concerns about component creator and component consumer, it's possíbel to assume component props as a "public api" of that component.
 
@@ -146,7 +146,7 @@ This means the best practice is to find the best equilibrium of how much props w
 
 <hr>
 
-### PropTypes
+## PropTypes
 
 PropTypes allow us to define which type of value can be passed as a prop to a reusable component. Although React allows us to do that, it's advised to make use of typescript to ensure the PropTypes are correctly specified. Also keep in mind that actually React developers do not use PropTypes frequently, prefering make the use of type script, because creating components with PropTypes is too time consuming.
 

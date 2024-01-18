@@ -1,4 +1,4 @@
-### Component (instance) lifecycle:
+## Component (instance) lifecycle:
 
 The lifecycle of a compoment can be simply described in the following stages:
 
@@ -23,7 +23,7 @@ It's important to understand that it's possible to hook into these different sta
 
 <hr>
 
-### useEffect hook:
+## useEffect hook:
 
 As already discussed, we can't create any kind of side effects inside the code component (which would happen for example if we force a look of renders inside it - which can simply be shown in with the code snippet below).
 
@@ -70,7 +70,7 @@ export default function MoviesApp() {
 
 <hr>
 
-### A deeper look on Effects:
+## A deeper look on Effects:
 
 Before we can have a look on what Effects really, are, it's important to remember where React creates side effects and what side effects are:
 
@@ -88,7 +88,7 @@ Before we can have a look on what Effects really, are, it's important to remembe
 
     Functions triggered by rendering a component. Effects allows us to write code to run ad different moments of the component lifecycle (mount, re-render or unmount)
 
-#### Quick comparison between event handlers and effects:
+### Quick comparison between event handlers and effects:
 
 1. Event handlers:
    1. Exececuted when the corresponding event happens
@@ -126,7 +126,7 @@ useEffect(function () {
 
 <hr>
 
-### The useEffect dependency array:
+## The useEffect dependency array:
 
 By default, and effect will run after every render. This can be prevented by passing a dependecy array to the **useEffect** function.
 
@@ -161,7 +161,7 @@ It's safe to assume **useEffect** as an event listener listening for dependecies
 
 To sumarize, we can use dependency array to run effects when the component renders or re-renders as a way to synchronze components in our code whenever any of the dependencies is updated.
 
-#### Diferent types of dependency array:
+### Diferent types of dependency array:
 
 - `useEffect(fn, [x, y, z])`: the effect syncronizes with changes happened on either x, y, or z and so, it runs on mount and re-renders triggered by updating either x, y or z
 - `useEffect(fn, [])`: the effect has no synchonization to any state or prop and so, it runs only during the mounting of the component
@@ -169,7 +169,7 @@ To sumarize, we can use dependency array to run effects when the component rende
 
 <hr>
 
-### The useEffect cleanup function:
+## The useEffect cleanup function:
 
 Cleaning up effects in react can easly be done inside the **userEffect** function, by adding a so called "clean up function". This function is optional, meaning that not always we don't have to return one from a specific effect.
 

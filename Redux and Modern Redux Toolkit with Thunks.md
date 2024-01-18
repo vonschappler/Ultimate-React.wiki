@@ -1,4 +1,4 @@
-### Introduction to Redux
+## Introduction to Redux
 
 **Redux** is a 3rd-party application, used to manage global state. For being a standalone library it can be integrated with React applications - using the **react-redux** library, other framkeworks and even being used with **Vanilla JavaScript**.
 
@@ -11,7 +11,7 @@ There are today two ways for writing code using Redux, which are compatible with
 1. Classic Redux
 1. Modern Redux Toolkit
 
-#### When to use Redux?
+### When to use Redux?
 
 |              | Local State                                                  | Global State                                                                                                                               |
 | ------------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -20,7 +20,7 @@ There are today two ways for writing code using Redux, which are compatible with
 
 Redux is then used mostly when there is lots of state that updates requently, mostly when it comes to **UI State**, since nowadays we have better options to manage those in **Remote State**, like for example, **React Query**.
 
-#### The Mechanism of **Redux**:
+### The Mechanism of **Redux**:
 
 An event handler function inside a component will dispact and action to the global store, which contains the current state of the components and individual reducers for each state stored inside it, making this store the "single source of truth" for all global state in the application.
 
@@ -32,7 +32,7 @@ The big goal of all this process is to make the state update logic separated fro
 
 <hr>
 
-### Using "Classic Redux":
+## Using "Classic Redux":
 
 In order to use **Classic Redux**, a few defaults are required:
 
@@ -145,7 +145,7 @@ store.dispatch(changeState_03_04('Some another new value', 700));
 console.log(store.getState());
 ```
 
-#### A modern way of structring React application code: the **features**:
+### A modern way of structring React application code: the **features**:
 
 As mentioned before, this way of structring the code consists in simply spliting files "per feature" inside the application folder structure. In short, what is done here is to create individual files for each important feature of the application, placing the ones related to each other inside a `<feature_name>` sub-folder.
 
@@ -243,7 +243,7 @@ const store = createStore(rootReducer);
 export default store;
 ```
 
-#### Connecting Redux and React:
+### Connecting Redux and React:
 
 In order to connect Redux and React, a 3rd-party package (**react-redux**) needs to be installed into the application, by using the command:
 
@@ -304,7 +304,7 @@ The **useSelector** hook receives as argument a callback function, from which we
 
 <hr>
 
-### Redux Middleware
+## Redux Middleware
 
 We make use of **Middlewares** when we require to execute any asynchronous operation in Redux. The main reason for this is that, although it's possible to make data fetching inside components, this approach is not ideal, since the best practices of coding suggest that the component should be as clear from logic as possible, which implies that the fetching data logic should be outside a component.
 
@@ -316,7 +316,7 @@ Although we can write **Middleware** functions ourselves, when to comes to Redux
 
 <hr>
 
-### Redux Thunk Middleware
+## Redux Thunk Middleware
 
 To use the **Thunk Middleware**, three steps are required:
 
@@ -366,7 +366,7 @@ export function changeState_03_04(newValue03, newValue04) {
 
 <hr>
 
-### Redux DevTools
+## Redux DevTools
 
 Redux comes with a nice developer toolkit which allows us to debug our code. In order to use this tookit, trhee steps are required:
 
@@ -401,7 +401,7 @@ export default store;
 
 <hr>
 
-### Using "Modern Redux (Redux Toolkit)":
+## Using "Modern Redux (Redux Toolkit)":
 
 Redux toolkit is the modern and preferred way of writing Redux Code. The reason for this it's because this toolkit is an "**opinionated**" approach, which forces developers to use Redux coding best practices.
 
@@ -509,7 +509,7 @@ export default stateBSlice.reducer;
 
 <hr>
 
-### Comparing Redux to the Context API:
+## Comparing Redux to the Context API:
 
 | Context API + useReducer                                                                                                        | Redux                                                          |
 | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |

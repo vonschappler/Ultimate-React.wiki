@@ -1,4 +1,4 @@
-### **useReducer** hook:
+## **useReducer** hook:
 
 The **useReducer** hook is a more advanced (and more complex) way to mange states in React than the **useState** hook.
 
@@ -89,7 +89,7 @@ const reset = function () {
 
 <hr>
 
-### **useReducer** in details:
+## **useReducer** in details:
 
 Making use of the **useState** for managning states may not be enough for the following sigutations:
 
@@ -136,7 +136,7 @@ dispatch({type: 'action_type_without_payload'})
 
 <hr>
 
-### A quick comparison between **useState** and **useReducer**:
+## A quick comparison between **useState** and **useReducer**:
 
 - **useState**:
   - Ideal for single or independent pieces of state (numbers, strings, singles arrays or object, etc.)
@@ -152,7 +152,7 @@ dispatch({type: 'action_type_without_payload'})
 
 <hr>
 
-### When to use **useReducer** hook then?:
+## When to use **useReducer** hook then?:
 
 In order to understand when to use the **useReducer** hook, just answer to the questions below:
 

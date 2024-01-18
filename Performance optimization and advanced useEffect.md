@@ -1,4 +1,4 @@
-### Optimization of React Applications:
+## Optimization of React Applications:
 
 The optmization of React Applications can be done by checking three different main fields:
 
@@ -28,7 +28,7 @@ In order to keep track of those, we make use of the profiler tool provided by Re
 
 <hr>
 
-### Making use of the **children prop** as peformance improvement
+## Making use of the **children prop** as peformance improvement
 
 If you have a component that is taking too long to rerender, one of the possible solutions to that is to make use of the chidlren prop as displayed below:
 
@@ -106,7 +106,7 @@ export default function Test() {
 
 <hr>
 
-### What's **memoization**?
+## What's **memoization**?
 
 Memoization is an optimization technique that executes a pure function once and saves the result in memory. If we try to execute the same function again, with the same arguments as the before, the previous saved result will be returned without the need of executing the function again.
 
@@ -116,7 +116,7 @@ In React, memoization is done by three different ways that will improve app spee
 - Memoizing **objects** with **useMemo**
 - Memoizing **functions** with **useCallback**
 
-#### The **memo** function:
+### The **memo** function:
 
 The **memo function** is used to create 'memoized' components that will not renender when its parent re-render, as long as the props passed to it remains the same between renders.
 
@@ -144,7 +144,7 @@ function App() {
 export default App;
 ```
 
-#### The **useMemo** and **useCallback** hooks:
+### The **useMemo** and **useCallback** hooks:
 
 We already know that when a component re-renders, EVERYTHING is recreated, including objects and functions defined inside that component, which means that a new render will always create a new object or function if their code are the same.
 
@@ -204,7 +204,7 @@ function App() {
 export default App;
 ```
 
-#### Preventing **wasted re-renders** in **Contexts**:
+### Preventing **wasted re-renders** in **Contexts**:
 
 Preventing wasted re-renders in Context is something to be done only if the three conditions below are true at the same time:
 
@@ -222,7 +222,7 @@ There are though some good practices which can be used when the 3 conditions lis
 
 <hr>
 
-### **Bundle Size** and \*\*Code Splitting:
+## **Bundle Size** and **Code Splitting**:
 
 The **Bundle** is a huge JavaScript file which contains the **entire application code**. When a client makes a request to a server, this bundle is sent to it, loading the entire Application at once, turning it into a SPA.
 
@@ -232,7 +232,7 @@ The **Bundle Size** is the amount of JavaScript that users have to download to s
 
 In order to optmize this bundle size, we make use of a tecnique called **code splitting**, which breaks the bundle into small parts which will be downloaded by the client as they need ("lasy loading").
 
-#### How to split the bundle code (lasy loading components) :
+### How to split the bundle code (lasy loading components) :
 
 - Splitting code on the router level:
 
@@ -262,7 +262,7 @@ More details about the **Suspense API** provided by modern React will come in la
 
 <hr>
 
-### Does and don't checklist for optimization:
+## Does and don't checklist for optimization:
 
 | Do                                                                                 | Don't...                                                                                                                       |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -276,7 +276,7 @@ More details about the **Suspense API** provided by modern React will come in la
 
 <hr>
 
-### Rules and guidelines for effectivelly use the **useEffect** hook:
+## Rules and guidelines for effectivelly use the **useEffect** hook:
 
 - Every **state variable** and **prop** used inside the effect **MUST** be included in the dependency array
 - All **reactive values** MUST be included in the dependency array, meaning that any **functions** or **variables** that make reference to other reactive values. Doing so we prevent stale closures in our code.
@@ -286,7 +286,7 @@ More details about the **Suspense API** provided by modern React will come in la
   > Remember that objects are recreated on each render (React uses the triple check operator on renders and re-renders, meaning that, for example `{} !== {}`, since the left side of the operator have a different reference than the right side of the operator)
 - The rules above also apply to any hook that makes use of a dependecy array.
 
-#### Removing unnecessary dependencies:
+### Removing unnecessary dependencies:
 
 - Function dependencies:
   1. Move the function **into the effect**
@@ -305,7 +305,7 @@ More details about the **Suspense API** provided by modern React will come in la
 
 <hr>
 
-### Closures in Effects:
+## Closures in Effects:
 
 In JavaScript, closure relates to the fact that a function captures all the variables from it lexic scope (from the place it was defined, at the time the funcion was created).
 

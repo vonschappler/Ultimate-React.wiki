@@ -1,4 +1,4 @@
-### Destructuring arrays and objects
+## Destructuring arrays and objects
 
 Destructuring is useful when we are working with one or more objects that contains multiple attributes or arrays.
 
@@ -59,7 +59,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/01-destruct
 
 <hr>
 
-### Rest/Spread operator
+## Rest/Spread operator
 
 The rest operator `...` is used to create an additional array which contains all elements in a arrya which were not defined inside a destructured array definition. It's always defined at the end of the destructured definition, as displayed below
 
@@ -109,7 +109,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/02-rest-spr
 
 <hr>
 
-### Literals
+## Literals
 
 Literals (<code>``</code>) are part of the features added to ES6. This allows to add JavaScript variables or operations inside a string.
 
@@ -123,7 +123,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/03-literals
 
 <hr>
 
-### Ternaries
+## Ternaries
 
 Ternaries are operations with 3 operators: a condition, the result if the condition is satisfied and the result if it's not.
 
@@ -137,7 +137,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/04-ternarie
 
 <hr>
 
-### Arrow Functions (aka expression functions)
+## Arrow Functions (aka expression functions)
 
 Arrow functions is a new way of writing quick and "one line" functions. Those are used mostly as callback functions and in most cases it's advised to store them into a variable.
 
@@ -158,9 +158,9 @@ The code for this lesson can be found [here](../tree/main/Section_04/05-arrow-fu
 
 <hr>
 
-### Logical operators and short-circuiting
+## Logical operators and short-circuiting
 
-#### And operator
+### And operator
 
 The And operator (`&&`) short-circuits when the condition checked as the first argument is `false`, automatically returning the the fisrt argument as a result.
 
@@ -180,7 +180,7 @@ console.log('name' && 'Yes a do have a name!');
 console.log(null && 'I do not have a nickname...');
 ```
 
-#### Or operator
+### Or operator
 
 The Or operator (`||`) short-circuits when the condition checked as the first argument is `true`, automatically returning the the fisrt argument as a result. This is mostly used to define default values.
 
@@ -200,7 +200,7 @@ console.log('name' || 'Yes a do have a name!');
 console.log(null && 'I do not have a nickname...');
 ```
 
-#### Nullish coalescing operator
+### Nullish coalescing operator
 
 The Nullish coalescing operator (`??`) short-circuits when the condition checked as the first argument is `true`, automatically returning the the fisrt argument as a result. This is mostly used to define default values. This works as a substitute of `||` for the falsy values `null` and `undefined`, returing everything else as value, no matter the value provided as fisrt argument.
 
@@ -216,7 +216,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/06-logical-
 
 <hr>
 
-### Optional Chaining
+## Optional Chaining
 
 Optional Chaining declarations (`?`) exist in order to specify to our JavaScript code to continue chaining properties from an object only if the previous one was found for the object in question. This is usefull if we are unsure about the existence of a property provided on from a data or an objcet to prevent returning undefined as a value while, simultaneously, setting a default value in case that property does not exist.
 
@@ -249,7 +249,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/07-optional
 
 <hr>
 
-### Array map
+## Array map
 
 The map method will loop through an array and as a result it will return a new array with the same length of the original array, with some operation applied to **EACH** element of the original array.
 
@@ -266,7 +266,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/08-array-ma
 
 <hr>
 
-### Array filter
+## Array filter
 
 The filter method will loop through an array and as a result it will return a new array with the elements that match the filter condition specified inside the callback function expected by the filter array method.
 
@@ -281,7 +281,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/09-array-fi
 
 <hr>
 
-### Array reduce
+## Array reduce
 
 The reduce method "reduces" the original array to a single value by executing the callback function provided with it on it's declaration. It basically loops through the array adding the current array value to the value returned (also know as accumulator - by convention defined as `acc` inside the callback function) on the previous calculation.
 
@@ -300,7 +300,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/10-array-re
 
 <hr>
 
-### Array Sort
+## Array Sort
 
 The sort method, the the name says, will sort an array, organizing it's elements, by default, in ascended order by converting them into strings and comparing their UTF-16 code values, mutating the original array.
 
@@ -326,11 +326,11 @@ The code for this lesson can be found [here](../tree/main/Section_04/11-array-so
 
 <hr>
 
-### Immutable Arrays
+## Immutable Arrays
 
 The simplest way of working with immutable arrays is applying our operations (add, delete, update, etc) to a new array, using the knowledge acquired in the previous classes. Examples of how to do it, are listed below.
 
-#### Adding elements to an Array
+### Adding elements to an Array
 
 ```javascript
 const numbers = [0, 1, 2, 3, 4];
@@ -339,7 +339,7 @@ const newNumbers = [...numbers, 5];
 console.log(newNumbers);
 ```
 
-#### Deleting elements from an Array
+### Deleting elements from an Array
 
 ```javascript
 const numbers = [0, 1, 2, 3, 4, 5];
@@ -348,7 +348,7 @@ const newNumbers = numbers.filter((el) => el !== 3);
 console.log(newNumbers);
 ```
 
-#### Updating elements from an Array
+### Updating elements from an Array
 
 ```javascript
 const numbers = [0, 1, 2, 3, 4, 5];
@@ -361,7 +361,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/12-immutabl
 
 <hr>
 
-### Promises
+## Promises
 
 In browsers, in order to get data from a external source/API, we usually mae use of the method `fetch()`, which requires as a parameter the URL of the source we wish to request data from.
 
@@ -385,7 +385,7 @@ The code for this lesson can be found [here](../tree/main/Section_04/13-promises
 
 <hr>
 
-### Async/Await
+## Async/Await
 
 A simple way to work with promises using the async/away way of hadling them is represented on the code below:
 

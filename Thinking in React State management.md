@@ -1,4 +1,4 @@
-### "Thinking in React"
+## "Thinking in React"
 
 The React mindset required for any React developer can be defined in two parts:
 
@@ -29,7 +29,7 @@ Keep in mind the process above is not something rigid, because it has a lot of b
 
 <hr>
 
-### Fundamentals of State Management
+## Fundamentals of State Management
 
 State management is deciding when to create pieces of state, defining their type and where those states will be placed in the application, following the specific data flow direction set by the developer.
 
@@ -45,7 +45,7 @@ States can either be local or global. The main difference between them is descri
 
 <hr>
 
-### State lifting:
+## State lifting:
 
 State lifting is defined simply as the process of moving a local state from a component to its parent. This is necessary when a state crated by one component needs to be accessed by its siblings.
 
@@ -76,7 +76,7 @@ function Parent() {
 
 <hr>
 
-### Derived State:
+## Derived State:
 
 A derived state is a state computed based from an existing state or from props.
 
@@ -100,7 +100,7 @@ console.log(avrgPay);
 
 <hr>
 
-### Sorting Arrays
+## Sorting Arrays
 
 To keep data immutable, the best practice to sort items is to create a new array of data based on the original one associated to the power of defived states.
 
@@ -124,7 +124,7 @@ console.log(sortedPeoplePay);
 
 <hr>
 
-### Splitting up the components into files
+## Splitting up the components into files
 
 To split a full application into a file per component, all that is necessary is to proceed as the following steps:
 
@@ -135,7 +135,7 @@ To split a full application into a file per component, all that is necessary is 
 
 <hr>
 
-### "Children props"
+## "Children props"
 
 Components in React can also be declared by using `opening` and `closing tags`, as displayed below:
 

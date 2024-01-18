@@ -1,4 +1,4 @@
-### Creating a React Application with Vite:
+## Creating a React Application with Vite:
 
 In order to create a React Application with Vite, the steps below are required:
 
@@ -87,7 +87,7 @@ Also it's important to notice that some aditional configurations may be required
 
 <hr>
 
-### Concepts of **Routing** and **Single Page** :
+## Concepts of **Routing** and **Single Page** :
 
 When it comes to React, routing means matching different **URLs** to different **UI views / components** using what we call as **routes**.
 
@@ -165,7 +165,7 @@ Also notice that the preferrable way to create the "navigation" component is by 
 
 <hr>
 
-### Styling options for React (or React SPAs):
+## Styling options for React (or React SPAs):
 
 It's important to remember that React "doesn't care" on how we decide to style our aplication and this is why there are so many different options for styling a React application. Most of those styling options are defined by 3rd-party libraries. The most common options are listed below:
 
@@ -176,7 +176,7 @@ It's important to remember that React "doesn't care" on how we decide to style o
 1. **Utility-first CSS, such as tailwindcss** inside each **JSX element**, by using the **className prop**, with a **local scope to the JSX element** and it's based on **CSS**
 1. Using UI libraries such as **Material UI**, **Chakra UI** or **Mantine**, for example.
 
-#### Using CSS modules
+### Using CSS modules
 
 CSS modules already come installed with both `creact-react-app` and `vite`, so no aditional instalation is necessary. As discussed above, CSS modules are basically a CSS file defined per component. The file created needs to follow a special convention, by naving its name as follows: `Component_Name.module.css`, eg, `PageNavigation.module.css`.
 
@@ -215,7 +215,7 @@ export default Component;
 
 <hr>
 
-### Nested routes and Index route:
+## Nested routes and Index route:
 
 Nested routes used when part of the UI needs to be controlled by a part of the URL. A nested rounte than exists when a URL changes subs components displayed inside a bigger component.
 
@@ -262,7 +262,7 @@ export default ParentComponent;
 
 <hr>
 
-### URL's as state management
+## URL's as state management
 
 The URL is an excellent place to store UI states (states what would alter how the UI should look like) and can be used as an alternative to **useState** in some situations such as: opening and closing panels, selected list item, list sorting order, applied filter, etc.
 
@@ -321,7 +321,7 @@ console.log({ stateVal1, stateVal2 });
 
 <hr>
 
-### Programmatic imperative navigation **useNavigate** custom hook:
+## Programmatic imperative navigation **useNavigate** custom hook:
 
 Programmatic navigation means navigating (imperativelly) to a specific link without the necessity of an user to interact with the UI to enter that link. A common use case of behavior is right after submiting a form, because most of the times we with to send the user to a different page, without the need of clicking links.
 
@@ -345,7 +345,7 @@ const navigate = useNavigate();
 
 <hr>
 
-### Programmatic declarative navigation with `<Navigate />`:
+## Programmatic declarative navigation with `<Navigate />`:
 
 The `<Navigate>` component is not used anymore after the custom hook **useNavigate** was implement on React. Although there are some specific use cases where making use of this component can be done, and that's mostly inside nested routes, such as displayed below:
 

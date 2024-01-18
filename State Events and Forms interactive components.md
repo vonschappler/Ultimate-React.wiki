@@ -1,4 +1,4 @@
-### Handling events the "**React way**"
+## Handling events the "**React way**"
 
 In React, as expected, events are handled in a declarative approach. This means that instead of using the imperative `addEventListener` (for example), we use something similar to **HTML inline event listeners**, always written in camel-case, like for example `onClick`, `onChange`, `onMouseOver`, etc.
 
@@ -25,7 +25,7 @@ function AlertButton() {
 
 <hr>
 
-### States in React
+## States in React
 
 State is the most important concept in React. States are data that a component can hold over time. They are the (in a analogical way), the "component's memory" because they hold information the component needs to "remember" during the application lifecicle.
 
@@ -73,7 +73,7 @@ function CounterButton() {
 
 <hr>
 
-### Updating States based on current State
+## Updating States based on current State
 
 The best practice to update states based on the current state is by using a callback function inside the setter function, just like as the show in the code below:
 
@@ -93,7 +93,7 @@ function CounterButton() {
 
 <hr>
 
-### A bit more about states and some guidelines:
+## A bit more about states and some guidelines:
 
 1. Each component has and manage its own state, no matter how many times it's rendered in the UI
 1. The UI a basicaly a a function of state. A React application is fundamentaly about change and update these states, which are reflected in the changes on the UI
@@ -104,7 +104,7 @@ function CounterButton() {
 
 <hr>
 
-### Forms in React
+## Forms in React
 
 In React, to work with forms, we add inside the JSX the `<form>` HTM element adding the form inputs afterwards just like if we were writing the form inside an HTML file.
 
@@ -155,7 +155,7 @@ This technici follow the React concept/technique of controlled elements, which m
 
 <hr>
 
-### State vs Props
+## State vs Props
 
 - States:
   1. Internal data, owned by the component
