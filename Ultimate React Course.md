@@ -29,7 +29,7 @@ This section focus in making a general overview of some basic JavaScript concept
 This section is focused on presenting the concepts of Components, Props and JSX used by **React**.
 
 4. [State, Events and Forms: interactive components](./State-Events-and-Forms-interactive-components)
- 
+
 This section is focused on the creation of interactive components in **React**, by using states, events and forms.
 
 5. [Thinking in **React**: State Management](./Thinking-in-React-State-management)
@@ -40,11 +40,9 @@ This section is focused on providing details on how and when use states in **Rea
 
 This section is focused in creating an application using **Composition**, how to make components reusable, explaining how to split an application into components and how to build layouts using **React**.
 
-
 7. [How **React** works behind the scenes](./How-React-works-behind-the-Scenes)
 
 This section is focused in presenting the concepts of how **React** works, while discussing concepts such as **instances**, **render phases**, **diffing** and making use of the **key prop** to reset states.
-
 
 8. [Effects and Data Fetching](./Effects-and-Data-Fetching)
 
@@ -54,35 +52,31 @@ This section is focused in preseting how to work **Effects and Data Fetching** i
 
 This section is focused in the **creation of custom hooks, refs and states** in **React**.
 
-
-10. [**React** before hooks: class-based **React**](./React-before-hooks-class-based-React)
+10. [**React** before hooks: **class-based React**](./React-before-hooks-class-based-React)
 
 This section is focused in presenting how **React** code was written before the hooks implementation.
 
-
-11. [The advanced useReducer hook](./The-advanced-useReducer-hook)
+11. [The advanced **useReducer** hook](./The-advanced-useReducer-hook)
 
 This section is focused in presenting how to use **useReducer** hook in **React**.
 
-12. [**React** Router: building Single-Page Applications (SPA)](./React-Router-Building-Single-page-Applications-SPA)
+12. [**React Router**: building Single-Page Applications (SPA)](./React-Router-Building-Single-page-Applications-SPA)
 
 This section is focused on the creation of a single page application (SPA) using the **React Router** 3rd party libary using **Vite**.
 
-13. [Advanced State management: the Context API](./Advanced-State-management-the-context-API)
+13. [Advanced State management: the **Context API**](./Advanced-State-management-the-context-API)
 
 This section is focused on presenting use of **Context API** for advanced state managment in **React**.
 
-
-14. [Performance Optimization and Advanced useEffect](./Performance-optimization-and-advanced-useEffect)
+14. [Performance Optimization and Advanced **useEffect**](./Performance-optimization-and-advanced-useEffect)
 
 This section is focused in presenting **optimization** techniques for **React** applications, by using advanced tools.
 
-
-15. [Redux and Modern Redux Toolkit (with Thunks)](./Redux-and-Modern-Redux-Toolkit-with-Thunks)
+15. [**Redux** and **Modern Redux Toolkit** (with Thunks)](./Redux-and-Modern-Redux-Toolkit-with-Thunks)
 
 This section is focused in presenting the concepts behind **Redux** and **Thunks**, while using the **Modern Redux Toolkit**.
 
-16. [**React** Router with data loading (v6.4+)](./React-Router-with-data-loading)
+16. [**React Router** with data loading (v6.4+)](./React-Router-with-data-loading)
 
 This section is focused in developing a full aplication from scratch using **React** and **Vite**.
 
@@ -90,10 +84,11 @@ This section is focused in developing a full aplication from scratch using **Rea
 
 This section is focused in creating the styling of the previously developed project using **Tailwind CSS**.
 
+18. [Adding **Redux** and Advanced **React Router**](./Adding-Redux-and-advanced-React-Router)
+
+This section is focused in making use of **Redux** in conjuction with some advanced **React Router**.
+
 <!--
-
-18. [Adding Redux and Advanced **React** Router](./Adding-Redux-and-advanced-React-Router)
-
 
 
 19. [Setting up the biggest project + styled components](./Setting-up-the-biggest-project)
@@ -117,9 +112,6 @@ This section is focused in creating the styling of the previously developed proj
 
 
 24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel) -->
-
-
-
 
 <hr>
 

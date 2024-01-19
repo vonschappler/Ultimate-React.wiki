@@ -18,8 +18,8 @@
 1. [Redux and Modern Redux Toolkit (with Thunks)](./Redux-and-Modern-Redux-Toolkit-with-Thunks)
 1. [React Router with data loading (v6.4+)](./React-Router-with-data-loading)
 1. [Tailwind CSS Crash Course: Styling the App](./Tailwind-CSS-Crash-Course-styling-the-app)
-<!--
 1. [Adding Redux and Advanced React Router](./Adding-Redux-and-advanced-React-Router)
+<!--
 1. [Setting up the biggest project + styled components](./Setting-up-the-biggest-project)
 1. [Supabase Crash Course: Building a Back-End](./Supabase-Crash-Course-building-a-Back-end)
 1. [React Query: managing remote state](./React-Query-managing-remote-state)
