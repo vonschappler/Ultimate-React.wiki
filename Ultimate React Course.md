@@ -88,10 +88,11 @@ This section is focused in creating the styling of the previously developed proj
 
 This section is focused in making use of **Redux** in conjuction with some advanced **React Router**.
 
-<!--
-
 
 19. [Setting up the biggest project + styled components](./Setting-up-the-biggest-project)
+
+This section is focused in setting up the project and working with styled components, while also going through the process of planning the application.
+<!--
 
 
 20. [Supabase Crash Course: Building a Back-End](./Supabase-Crash-Course-building-a-Back-end)
@@ -202,3 +203,6 @@ The final code presented in the list below also may have differ a bit from the f
 1. **Fast Pizza**: a full application built from scratch, using vite
    1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-fast-pizza)
    1. [Deployment Preview](https://vonschappler.github.io/react-fast-pizza)
+1. **Wild Oasis**: another full application built from scratch, using vite, with a backend support and dashboard
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-wild-oasis)
+   1. [Deployment Preview](https://vonschappler.github.io/react-wild-oasis)

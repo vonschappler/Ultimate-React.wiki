@@ -469,9 +469,3 @@ To use that custom font, all we need to do is to make use of the class `font-xx`
 ```html
 <h1 class="font-sansation">A simple H1 with the custom Sansation font</h1>
 ```
-
-## Styling the OrderForm:
-
-<hr>
-
-## Styling the OrderOverview:
