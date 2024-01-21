@@ -92,13 +92,13 @@ This section is focused in making use of **Redux** in conjuction with some advan
 19. [Setting up the biggest project + styled components](./Setting-up-the-biggest-project)
 
 This section is focused in setting up the project and working with styled components, while also going through the process of planning the application.
-<!--
 
 
 20. [Supabase Crash Course: Building a Back-End](./Supabase-Crash-Course-building-a-Back-end)
 
+This  section is focused in building the back-end for the application using **Supabase**.
 
-
+<!--
 21. [**React** Query: managing remote state](./React-Query-managing-remote-state)
 
 
