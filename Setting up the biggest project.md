@@ -54,7 +54,7 @@ They'll also need a customer website where the clients can book their stays, usi
 
 | Client-Side Renderding                                                                | Server-Side Rendering                                         |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| Used to build Single-Page Applications                                                | User do build Mulit-Page Applications                         |
+| Used to build Single-Page Applications                                                | Used to build Multi-Page Applications                         |
 | All HTML is renderend on the client                                                   | Some HTM is rendered on the server                            |
 | All JavaScript needs to be downloaded before apps start running (bad for performance) | More performant, since less JavaScript needs to be downloaded |
 | Perfect use case: applications used internally as tools inside companies              | The React team is moving to this direction                    |
@@ -243,6 +243,7 @@ function App() {
 ```
 
 > NOTES:
+>
 > 1. If we wish to define some default props for components we can add an object to our styled component jsx file, like in the snippet below:
 >
 > ```javascript
@@ -282,7 +283,7 @@ function App() {
 > import styled, { css } from 'styled-components';
 >
 > const Styled3rdPartyComponent = styled(ThrdPartyComponent)`
-> /* css definitions */
+>   /* css definitions */
 > `;
 > // other definitions here
 > ```
