@@ -104,12 +104,12 @@ This section is focused in managing remote state, making use of **React Query** 
 
 This section is focused in presenting some advanced react patterns, such as compund components, render props, and many others.
 
-<!--
 
 23. [Implementing more features: Authentication, Dashboard, etc](./Implemeting-more-features-Authentication-Dashboard-etc)
 
+This section is focused in implemeting the final features to our project.
 
-
+<!--
 24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel) -->
 
 <hr>

@@ -98,18 +98,18 @@ It's advised to have the option **Enable Row Level Security** checked and then (
 | status       | text                                            | null          | not checked |
 | hasBreakfast | bool                                            | null          | not checked |
 | isPaid       | bool                                            | null          | not checked |
-| cabinId      | int8<br>(references cabins table id column)* | null          | not checked |
-| guestId      | int8<br>(references guests table id column)** | null          | not checked |
+| cabinId      | int8<br>(references cabins table id column)\*   | null          | not checked |
+| guestId      | int8<br>(references guests table id column)\*\* | null          | not checked |
 
 > NOTES:
 >
 > 1. When thinking about relationships, we need to give consideration on **how many entities are linked to each other**. In the example, **one booking** can be only about **one cabin** and **one guest** at the same time, although a guest can create bookings for multiple cabins.
 >
 >    This means that the **foreing key needs always to be placed on the table that relates to a single row** - reason why the cabin and guests are placed inside bookings and not the other way around.
-> 
-> \*  To create a reference between **bookings and cabins**, when defining the column we click on the **chain** button next to the column name and fill in the fields by selecting the **cabins** table and select the **id** as the recerence column.
-> 
-> \** To create a reference between **bookings and guests**, when defining the column we click on the **chain** button next to the column name and fill in the fields by selecting the **guests** table and select the **id** as the recerence column.
+>
+> \* To create a reference between **bookings and cabins**, when defining the column we click on the **chain** button next to the column name and fill in the fields by selecting the **cabins** table and select the **id** as the recerence column.
+>
+> \*\* To create a reference between **bookings and guests**, when defining the column we click on the **chain** button next to the column name and fill in the fields by selecting the **guests** table and select the **id** as the recerence column.
 
 <hr>
 
@@ -199,4 +199,3 @@ From there, it's possible to setup the name for the bucket, accessility rules an
 After all settings for the bucket are defined, just click on **Save** and wait for the bucket to be created.
 
 Adding files to a bucket is as easy as **drag and drop**, so after the bucket is created, just add files to it, if desired.
-

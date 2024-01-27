@@ -595,6 +595,4 @@ function CreateCabinForm({ cabinToEdit = {} }) {
 export default CreateCabinForm;
 ```
 
-> Note: these files were edited so we coude reuse the code for both creating and editing a cabin entry on the database. Another posibility would also to create separed components/functions separatedly, but here we opted to make use of **reusability**.
-
-<hr>
+> Note: these files were edited so we could reuse the code for both creating and editing a cabin entry on the database. Another posibility would also to create separed components/functions separatedly, but here we opted to make use of **reusability**.

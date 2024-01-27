@@ -256,5 +256,3 @@ The **createPortal** function needs two arguments:
 We can say as an analory that this is a portal that creates a tunel from a component to another, no matter on where the component is inside the rendered DOM tree. One of the advantages to make use of this is simple because this helps to avoid conflict some CSS property definitions like for example `overflow: hidden` when we build a modal.
 
 Of course there are many other cases when the use of portals are useful, but this is just one example among many situations in where css definitions can conflict and where using a "portal" can help us to prevent this conflict.
-
-
