@@ -4,4 +4,4 @@ Those notes were written while watching the tutorial videos while taking the cla
 
 Because english is not my mother language, they can contain some typos and everything written here is based on my understanding about the discussed topics and may not be 100% accurate.
 
-If you want the full course, support the instructor by buying their course [Udemy](https://www.udemy.com/share/108PTo3@M5KmD6EfCdwFVwXbxNIzJrsjIYSOfeVlZhbAHHuY2scnb18AWvO9ypLrmJjCSXarnQ==/).
+If you want the full course, support the instructor by buying their course on [Udemy](https://www.udemy.com/share/108PTo3@M5KmD6EfCdwFVwXbxNIzJrsjIYSOfeVlZhbAHHuY2scnb18AWvO9ypLrmJjCSXarnQ==/).
