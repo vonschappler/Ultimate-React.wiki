@@ -109,8 +109,9 @@ This section is focused in presenting some advanced react patterns, such as comp
 
 This section is focused in implemeting the final features to our project.
 
-<!--
-24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel) -->
+24. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel)
+
+This section is focused in presenting how to deploy an application to **Netlify** and/or **Vercel**.
 
 <hr>
 
