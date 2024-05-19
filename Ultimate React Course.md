@@ -104,7 +104,6 @@ This section is focused in managing remote state, making use of **React Query** 
 
 This section is focused in presenting some advanced react patterns, such as compund components, render props, and many others.
 
-
 23. [Implementing more features: Authentication, Dashboard, etc](./Implemeting-more-features-Authentication-Dashboard-etc)
 
 This section is focused in implemeting the final features to our project.
@@ -117,7 +116,9 @@ This section is focused in presenting how to deploy an application to **Netlify*
 
 This section is focused in presenting the basic concepts of Next.js
 
-1. 
+26. [Building a Website](./Building-a-website)
+
+This section is focused in progressing with the Next.js project building
 
 <hr>
 

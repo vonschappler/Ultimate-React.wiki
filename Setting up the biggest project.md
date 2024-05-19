@@ -1,6 +1,6 @@
-## Application planning:
+## Dahsboard Application planning:
 
-For this project we'll build an application for the "**Wild Oasis**", which is a small boutique hotal with 8 luxurious wooden cabins.
+For this project we'll build an application for the "**The Wild Oasis**", which is a small boutique hotal with 8 luxurious wooden cabins.
 
 This fictional business wants a custom application to manage everything about the hotel (**bookings**, **cabins**, **guests**, etc.). So, this will be an internal application used by the business to **check in guests** when they arrive.
 
@@ -55,14 +55,15 @@ They'll also need a customer website where the clients can book their stays, usi
 | Client-Side Renderding                                                                | Server-Side Rendering                                         |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | Used to build Single-Page Applications                                                | Used to build Multi-Page Applications                         |
-| All HTML is renderend on the client                                                   | Some HTM is rendered on the server                            |
+| All HTML is renderend on the client                                                   | Some HTML is rendered on the server                           |
 | All JavaScript needs to be downloaded before apps start running (bad for performance) | More performant, since less JavaScript needs to be downloaded |
 | Perfect use case: applications used internally as tools inside companies              | The React team is moving to this direction                    |
 
 #### The tech stack chosen:
 
-| Routing                 | React Router                                                       |
+| Category                | Technology                                                         |
 | ----------------------- | ------------------------------------------------------------------ |
+| Routing                 | React Router                                                       |
 | Styling                 | Styled components                                                  |
 | Remote state management | React Query                                                        |
 | UI state management     | Context API                                                        |
