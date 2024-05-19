@@ -113,6 +113,12 @@ This section is focused in implemeting the final features to our project.
 
 This section is focused in presenting how to deploy an application to **Netlify** and/or **Vercel**.
 
+25. [Overview of Next.js and "App" router](./Overview-of-NextJs-with-App-Router)
+
+This section is focused in presenting the basic concepts of Next.js
+
+1. 
+
 <hr>
 
 # Coding Challenges

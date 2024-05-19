@@ -263,7 +263,7 @@ The snippet of code below will create a basic layout that fills the screen, whil
 To change the style when an HTML element is being hovered, all we need to do is to prepend the hover class to the new styles that should be applied to the element when it's hovered, like in the snippet of code below:
 
 ```html
-<h1 class="text-red-100 hover:bg-blue-100 text-yellow-500">Some H1 text</h1>
+<h1 class="text-red-100 hover:bg-blue-100 hover:text-yellow-500">Some H1 text</h1>
 ```
 
 ### Animations:
