@@ -178,7 +178,7 @@ The code for this challenge can be found [here](../tree/main/Challenges/11-worko
 
 12. Fetching number of cabins
 
-The code for this challenge can be found [here](../tree/main/Challenges/12-wild-oasis-clg-01).
+The code for this challenge can be found [here](../tree/main/Challenges/12-wild-oasis-next-clg-01).
 
 <hr>
 
