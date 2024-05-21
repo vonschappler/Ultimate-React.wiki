@@ -118,7 +118,11 @@ This section is focused in presenting the basic concepts of Next.js
 
 26. [Building a Website](./Building-a-website)
 
-This section is focused in progressing with the Next.js project building
+This section is focused in progressing with the Next.js website building
+
+27. [Data fetching, caching and rendering](./Data-fetching-caching-and-rendering)
+
+This section is focused on concepts required for data manangement
 
 <hr>
 

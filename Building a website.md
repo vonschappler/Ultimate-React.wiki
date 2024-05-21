@@ -153,7 +153,7 @@ Keep in mind that the way the image component was used above it's just one of th
 
 <hr>
 
-## Nested Routes. Pages and Layouts:
+## Nested Routes, Pages and Layouts:
 
 As already discussed about the **App router** model for **Next.js**, new routes are created based on the folder structure of the project, in which:
 

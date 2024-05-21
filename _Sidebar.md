@@ -27,3 +27,4 @@
 1. [Deployment with Netlify and Vercel](./Deployment-with-Netlify-and-Vercel)
 1. [Overview of Next.js and "App" router](./Overview-of-NextJs-with-App-Router)
 1. [Building a Website](./Building-a-website)
+1. [Data fetching, caching and rendering](./Data-fetching-caching-and-rendering)
