@@ -176,6 +176,10 @@ The code for this challenge can be found [here](../tree/main/Challenges/10-react
 
 The code for this challenge can be found [here](../tree/main/Challenges/11-workout-timer).
 
+12. Fetching number of cabins
+
+The code for this challenge can be found [here](../tree/main/Challenges/12-wild-oasis-clg-01).
+
 <hr>
 
 # Developed Projects
