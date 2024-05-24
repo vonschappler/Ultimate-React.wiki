@@ -124,6 +124,10 @@ This section is focused in progressing with the Next.js website building
 
 This section is focused on concepts required for data manangement
 
+28. [Client and Server Interactions](./Client-and-server-interactions)
+
+This section is focused in preseting concepts related to interactions between client and server
+
 <hr>
 
 # Coding Challenges

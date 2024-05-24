@@ -28,3 +28,4 @@
 1. [Overview of Next.js and "App" router](./Overview-of-NextJs-with-App-Router)
 1. [Building a Website](./Building-a-website)
 1. [Data fetching, caching and rendering](./Data-fetching-caching-and-rendering)
+1. [Client and Server Interactions](./Client-and-server-interactions)
