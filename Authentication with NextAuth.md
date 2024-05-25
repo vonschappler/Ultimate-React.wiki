@@ -176,9 +176,10 @@ export const {
   signOut,
 } = NextAuth(authConfig);
 ```
+
 Also in order to make this work, since we are redirecting users to the `/login` route (with a login button) in case they reach the protected route defined in the middleware, we need to make use of server actions as a way to provide some functionality to server components, only because we want the login part of our application to be rendered as a server component, so either the skeleton code and the explanation for this procces will be added to this.
 
-For more about server actions check [this page](./Mutations-with-Server-Actions).
+For more about server actions check [this page](./Mutation-and-Server-Actions).
 
 A similar proccess as described above (the use of server actions) can be done to create a logout process, but again, this proccess will not be detailed here.
 
@@ -188,8 +189,52 @@ A similar proccess as described above (the use of server actions) can be done to
 
 Let's remember that when we first created the internal application for **The Wild Oasis**, we created a `guests` table. This is the table that we'll be using for storing the new guests information to our application, so those can create new reservations of cabins and also make changes on theor profiles.
 
-So to do so, we need to connect those two pieces, just like shown in snippets of code below:
+So to do so, we need to connect those two pieces, just like shown in snippet of code below:
 
 ```javascript
+// auth.js
+import NextAuth from 'next-auth';
+import Google from 'next-auth/providers/google';
+import { createGuest, getGuest } from './data-service';
 
+const authConfig = {
+  providers: [
+    Google({
+      clientId: process.env.AUTH_GOOGLE_ID,
+      clientSecret: process.env.AUTH_GOOGLE_SECRET,
+    }),
+  ],
+  callbacks: {
+    authorized({ auth, request }) {
+      return !!auth?.user;
+    },
+    async signIn({ user, account, profile }) {
+      try {
+        const existingGuest = await getGuest(user.email);
+        console.log(existingGuest);
+
+        if (!existingGuest)
+          await createGuest({ email: user.email, fullName: user.name });
+        return true;
+      } catch {
+        return false;
+      }
+    },
+    async session({ session, user }) {
+      const guest = await getGuest(session.user.email);
+      session.user.gestId = guest.id;
+      return session;
+    },
+  },
+  pages: {
+    signIn: '/login',
+  },
+};
+
+export const {
+  auth,
+  handlers: { GET, POST },
+  signIn,
+  signOut,
+} = NextAuth(authConfig);
 ```

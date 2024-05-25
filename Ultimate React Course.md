@@ -132,7 +132,9 @@ This section is focused in presenting concepts related to interactions between c
 
 This section is focused in presenting the concepts related to authentication inside a Next.js application
 
+30. [Mutation and Server Actions](./Mutation-and-Server-Actions)
 
+This section is focused in presenting the concepts related database operations using server actions to create, edit and delete information
 
 <hr>
 
@@ -189,6 +191,10 @@ The code for this challenge can be found [here](../tree/main/Challenges/11-worko
 12. Fetching number of cabins
 
 The code for this challenge can be found [here](../tree/main/Challenges/12-wild-oasis-next-clg-01).
+
+13. Updating a reservation
+
+The code for this challenge can be found [here](../tree/main/Challenges/13-wild-oasis-next-clg-02).
 
 <hr>
 
