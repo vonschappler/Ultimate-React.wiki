@@ -8,6 +8,12 @@ npm install @supabase/supabase-js
 
 ```javascript
 // supabase.js
+import { createClient } from '@supabase/supabase-js';
+
+const URL = process.env.SUPABASE_URL;
+const KEY = process.env.SUPABASE_KEY;
+
+export const supabase = createClient(URL, KEY);
 ```
 
 Note that this time around we are using enviromental variables, so we nee to define the variables in a `.env.locals` file, on the root of the project, with the following structure:

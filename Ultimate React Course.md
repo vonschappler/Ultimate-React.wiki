@@ -122,11 +122,17 @@ This section is focused in progressing with the Next.js website building
 
 27. [Data fetching, caching and rendering](./Data-fetching-caching-and-rendering)
 
-This section is focused on concepts required for data manangement
+This section is focused on presenting concepts required for data manangement
 
 28. [Client and Server Interactions](./Client-and-server-interactions)
 
-This section is focused in preseting concepts related to interactions between client and server
+This section is focused in presenting concepts related to interactions between client and server
+
+29. [Authentication with NextAuth](./Authentication-with-NextAuth)
+
+This section is focused in presenting the concepts related to authentication inside a Next.js application
+
+
 
 <hr>
 

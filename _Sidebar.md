@@ -29,3 +29,4 @@
 1. [Building a Website](./Building-a-website)
 1. [Data fetching, caching and rendering](./Data-fetching-caching-and-rendering)
 1. [Client and Server Interactions](./Client-and-server-interactions)
+1. [Authentication with NextAuth](./Authentication-with-NextAuth)
