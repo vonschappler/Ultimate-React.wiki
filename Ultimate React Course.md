@@ -136,6 +136,10 @@ This section is focused in presenting the concepts related to authentication ins
 
 This section is focused in presenting the concepts related database operations using server actions to create, edit and delete information
 
+31. [Deplying to Vercel](./Deploying-a-Nextjs-project-to-Vercel)
+
+This section is focused in preparing the application for deployment on Vercel
+
 <hr>
 
 # Coding Challenges
@@ -236,3 +240,8 @@ The final code presented in the list below also may have differ a bit from the f
 1. **Wild Oasis**: another full application built from scratch, using vite, with a backend support and dashboard
    1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/react-wild-oasis)
    1. [Deployment Preview](https://vonschappler.github.io/react-wild-oasis)
+1. **Wild Oasis Website**: another full application built from scratch, using Next.js, with features like user login, cabins reservations and more
+   1. [Code for Vercel Deployment](https://github.com/vonschappler/vercel-wild-oasis)
+   1. [Deployment Preview (Vercel)](https://von-wild-oasis-site.vercel.app)
+   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/next-wild-oasis)
+   1. [Deployment Preview (GitHub Pages)](https://vonschappler.github.io/react-next-wild-oasis)

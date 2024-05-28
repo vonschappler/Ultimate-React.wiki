@@ -31,3 +31,4 @@
 1. [Client and Server Interactions](./Client-and-server-interactions)
 1. [Authentication with NextAuth](./Authentication-with-NextAuth)
 1. [Mutation and Server Actions](./Mutation-and-Server-Actions)
+1. [Deplying to Vercel](./Deploying-a-Nextjs-project-to-Vercel)
