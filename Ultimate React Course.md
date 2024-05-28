@@ -136,9 +136,13 @@ This section is focused in presenting the concepts related to authentication ins
 
 This section is focused in presenting the concepts related database operations using server actions to create, edit and delete information
 
-31. [Deplying to Vercel](./Deploying-a-Nextjs-project-to-Vercel)
+31. [Deploying to Vercel](./Deploying-a-Nextjs-project-to-Vercel)
 
 This section is focused in preparing the application for deployment on Vercel
+
+32. [Using the Pages Router](./Using-the-pages-router)
+
+This section is focused in presenting the "legacy" Next.js **pages router**
 
 <hr>
 
@@ -243,5 +247,3 @@ The final code presented in the list below also may have differ a bit from the f
 1. **Wild Oasis Website**: another full application built from scratch, using Next.js, with features like user login, cabins reservations and more
    1. [Code for Vercel Deployment](https://github.com/vonschappler/vercel-wild-oasis)
    1. [Deployment Preview (Vercel)](https://von-wild-oasis-site.vercel.app)
-   1. [Code adapted to Github Pages Deployment](https://github.com/vonschappler/next-wild-oasis)
-   1. [Deployment Preview (GitHub Pages)](https://vonschappler.github.io/react-next-wild-oasis)
