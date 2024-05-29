@@ -1,6 +1,6 @@
 # Introduction
 
-This wiki was created with a set of personal annotations taken while I was taken the classes from the course **The Ultimate React Course 2024: **React**, Redux & More**, by **Jonas Schmedtmann**.
+This wiki was created with a set of personal annotations taken while I was taking the classes from the course **The Ultimate React Course 2024: **React**, Redux & More**, by **Jonas Schmedtmann**.
 
 I was initially taking some personal notes in a single file, which ended too extensive and hard to manage, reason why I decided to convert the set of notes in this wiki.
 
