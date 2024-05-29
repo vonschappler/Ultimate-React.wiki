@@ -210,7 +210,7 @@ The code for this challenge can be found [here](../tree/main/Challenges/13-wild-
 
 The final code for each project developed has its own repository when they reach their final stage of production and they are listed here in order of completion.
 
-The final code presented in the list below also may have differ a bit from the final code presented on this main code repository, since parts of them required some small adaptations in order to work properly with github pages, once their preview are hosted on **Github Pages**. What matters is the concept behind them, so both for that purpose, either the final code of the project inside this main repository or from their indivudal repository can be used as reference to check which **React Concepts** were discussed/taught/learned during the project excecution.
+The final code presented in the list below also may have differ a bit from the final code presented on this main code repository, since parts of them required some small adaptations in order to work properly with github pages, once their preview are hosted on **Github Pages**, when possible. What matters is the concept behind them, so both for that purpose, either the final code of the project inside this main repository or from their indivudal repository can be used as reference to check which **React Concepts** were discussed/taught/learned during the project excecution.
 
 ## Main Projects Listing
 
