@@ -1,6 +1,6 @@
 # Navigation
 
-1. [Home](./Home.md)
+1. [Home](./Home)
 1. [Introducion](./Introduction)
 1. [A First Look at React](./A-First-Look-at-React)
 1. [Review of Essential JavaScript for React](./Review-of-Essential-JavaScript-for-React)
